@@ -7,5 +7,13 @@ authors:
     given-names: "Deheng"
     email: "ydyl1991@gmail.com"
 repository-code: "https://github.com/YeDeheng/Awesome-Modern-RL"
+url: "https://github.com/YeDeheng/Awesome-Modern-RL"
 license: CC-BY-4.0
 date-released: 2026-12-27
+keywords:
+  - reinforcement learning
+  - world models
+  - offline reinforcement learning
+  - RLHF
+  - RLVR
+  - reasoning agents
