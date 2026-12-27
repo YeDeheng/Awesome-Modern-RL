@@ -44,6 +44,7 @@ Rather than grouping systems by algorithmic family alone, this taxonomy places f
 - [Real-World Applications Outside Games & Text](#real-world-applications-outside-games--text) (14 papers)
 - [Frontier & Open Problems](#frontier--open-problems) (9 papers)
 - [Downloadable Data & BibTeX](#downloadable-data--bibtex)
+- [Corrections & Contributions](#corrections--contributions)
 
 ---
 
@@ -70,24 +71,24 @@ Every paper below is maintained in `papers/modern_rl.bib` and grouped by its pri
 | Year | Paper | Authors | Venue | Link / ID |
 |:---:|---|---|---|---:|
 | 2016 | Asynchronous Methods for Deep Reinforcement Learning | Volodymyr Mnih et al. | ICML | [arXiv:1602.01783](https://arxiv.org/abs/1602.01783) |
-| 2016 | Deep Exploration via Bootstrapped DQN | Ian Osband et al. | NeurIPS | — |
-| 2016 | High-Dimensional Continuous Control Using Generalized Advantage Estimation | John Schulman et al. | ICLR | — |
+| 2016 | Deep Exploration via Bootstrapped DQN | Ian Osband et al. | NeurIPS | [arXiv:1602.04621](https://arxiv.org/abs/1602.04621) |
+| 2016 | High-Dimensional Continuous Control Using Generalized Advantage Estimation | John Schulman et al. | ICLR | [arXiv:1506.02438](https://arxiv.org/abs/1506.02438) |
 | 2016 | Mastering the Game of Go with Deep Neural Networks and Tree Search | David Silver et al. | Nature | [DOI:10.1038/nature16961](https://doi.org/10.1038/nature16961) |
-| 2017 | A Distributional Perspective on Reinforcement Learning | Marc G. Bellemare et al. | ICML | — |
-| 2017 | Curiosity-driven Exploration by Self-supervised Prediction | Deepak Pathak et al. | ICML | — |
-| 2017 | Hindsight Experience Replay | Marcin Andrychowicz et al. | NeurIPS | — |
+| 2017 | A Distributional Perspective on Reinforcement Learning | Marc G. Bellemare et al. | ICML | [arXiv:1707.06887](https://arxiv.org/abs/1707.06887) |
+| 2017 | Curiosity-driven Exploration by Self-supervised Prediction | Deepak Pathak et al. | ICML | [arXiv:1705.05363](https://arxiv.org/abs/1705.05363) |
+| 2017 | Hindsight Experience Replay | Marcin Andrychowicz et al. | NeurIPS | [arXiv:1707.01495](https://arxiv.org/abs/1707.01495) |
 | 2017 | Mastering the Game of Go without Human Knowledge | David Silver et al. | Nature | [DOI:10.1038/nature24270](https://doi.org/10.1038/nature24270) |
 | 2017 | Proximal Policy Optimization Algorithms | John Schulman et al. | Preprint | [arXiv:1707.06347](https://arxiv.org/abs/1707.06347) |
 | 2017 | Thinking Fast and Slow with Deep Learning and Tree Search | Thomas Anthony et al. | NeurIPS | [arXiv:1705.08439](https://arxiv.org/abs/1705.08439) |
 | 2018 | A General Reinforcement Learning Algorithm that Masters Chess, Shogi, and Go through Self-Play | David Silver et al. | Science | [DOI:10.1126/science.aar6404](https://doi.org/10.1126/science.aar6404) |
 | 2018 | Deep Reinforcement Learning that Matters | Peter Henderson et al. | AAAI | [arXiv:1709.06560](https://arxiv.org/abs/1709.06560) |
-| 2018 | Distributional Reinforcement Learning with Quantile Regression | Will Dabney et al. | AAAI | — |
-| 2018 | Implicit Quantile Networks for Distributional Reinforcement Learning | Will Dabney et al. | ICML | — |
-| 2018 | Noisy Networks for Exploration | Meire Fortunato et al. | ICLR | — |
-| 2018 | Rainbow: Combining Improvements in Deep Reinforcement Learning | Matteo Hessel et al. | AAAI | — |
-| 2019 | Exploration by Random Network Distillation | Yuri Burda et al. | ICLR | — |
+| 2018 | Distributional Reinforcement Learning with Quantile Regression | Will Dabney et al. | AAAI | [arXiv:1710.10044](https://arxiv.org/abs/1710.10044) |
+| 2018 | Implicit Quantile Networks for Distributional Reinforcement Learning | Will Dabney et al. | ICML | [arXiv:1806.06923](https://arxiv.org/abs/1806.06923) |
+| 2018 | Noisy Networks for Exploration | Meire Fortunato et al. | ICLR | [arXiv:1706.10295](https://arxiv.org/abs/1706.10295) |
+| 2018 | Rainbow: Combining Improvements in Deep Reinforcement Learning | Matteo Hessel et al. | AAAI | [arXiv:1710.02298](https://arxiv.org/abs/1710.02298) |
+| 2019 | Exploration by Random Network Distillation | Yuri Burda et al. | ICLR | [arXiv:1810.12894](https://arxiv.org/abs/1810.12894) |
 | 2019 | Go-Explore: a New Approach for Hard-Exploration Problems | Adrien Ecoffet et al. | Preprint | [arXiv:1901.10995](https://arxiv.org/abs/1901.10995) |
-| 2020 | Never Give Up: Learning Directed Exploration Strategies | Adrià Puigdomènech Badia et al. | ICLR | — |
+| 2020 | Never Give Up: Learning Directed Exploration Strategies | Adrià Puigdomènech Badia et al. | ICLR | [arXiv:2002.06038](https://arxiv.org/abs/2002.06038) |
 
 ### Era II (2018–2022): Large-Scale RL, World Models & Offline RL
 
@@ -96,66 +97,66 @@ Every paper below is maintained in `papers/modern_rl.bib` and grouped by its pri
 | Year | Paper | Authors | Venue | Link / ID |
 |:---:|---|---|---|---:|
 | 2016 | Continuous Control with Deep Reinforcement Learning | Timothy P. Lillicrap et al. | ICLR | [arXiv:1509.02971](https://arxiv.org/abs/1509.02971) |
-| 2016 | Generative Adversarial Imitation Learning | Jonathan Ho & Stefano Ermon | NeurIPS | — |
+| 2016 | Generative Adversarial Imitation Learning | Jonathan Ho & Stefano Ermon | NeurIPS | [arXiv:1606.03476](https://arxiv.org/abs/1606.03476) |
 | 2016 | RL²: Fast Reinforcement Learning via Slow Reinforcement Learning | Yan Duan et al. | Preprint | [arXiv:1611.02779](https://arxiv.org/abs/1611.02779) |
-| 2017 | FeUdal Networks for Hierarchical Reinforcement Learning | Alexander Sasha Vezhnevets et al. | ICML | — |
-| 2017 | Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks | Chelsea Finn et al. | ICML | — |
-| 2017 | Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments | Ryan Lowe et al. | NeurIPS | — |
-| 2017 | The Option-Critic Architecture | Pierre-Luc Bacon et al. | AAAI | — |
+| 2017 | FeUdal Networks for Hierarchical Reinforcement Learning | Alexander Sasha Vezhnevets et al. | ICML | [arXiv:1703.01161](https://arxiv.org/abs/1703.01161) |
+| 2017 | Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks | Chelsea Finn et al. | ICML | [arXiv:1703.03400](https://arxiv.org/abs/1703.03400) |
+| 2017 | Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments | Ryan Lowe et al. | NeurIPS | [arXiv:1706.02275](https://arxiv.org/abs/1706.02275) |
+| 2017 | The Option-Critic Architecture | Pierre-Luc Bacon et al. | AAAI | [arXiv:1609.05140](https://arxiv.org/abs/1609.05140) |
 | 2018 | Addressing Function Approximation Error in Actor–Critic Methods | Scott Fujimoto et al. | ICML | [arXiv:1802.09477](https://arxiv.org/abs/1802.09477) |
-| 2018 | Counterfactual Multi-Agent Policy Gradients | Jakob Foerster et al. | AAAI | — |
-| 2018 | Data-Efficient Hierarchical Reinforcement Learning | Ofir Nachum et al. | NeurIPS | — |
+| 2018 | Counterfactual Multi-Agent Policy Gradients | Jakob Foerster et al. | AAAI | [arXiv:1705.08926](https://arxiv.org/abs/1705.08926) |
+| 2018 | Data-Efficient Hierarchical Reinforcement Learning | Ofir Nachum et al. | NeurIPS | [arXiv:1805.08296](https://arxiv.org/abs/1805.08296) |
 | 2018 | Deep Reinforcement Learning in a Handful of Trials Using Probabilistic Dynamics Models | Kurtland Chua et al. | NeurIPS | [arXiv:1805.12114](https://arxiv.org/abs/1805.12114) |
 | 2018 | Distributed Prioritized Experience Replay | Dan Horgan et al. | ICLR | [arXiv:1803.00933](https://arxiv.org/abs/1803.00933) |
 | 2018 | IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures | Lasse Espeholt et al. | ICML | [arXiv:1802.01561](https://arxiv.org/abs/1802.01561) |
-| 2018 | QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning | Tabish Rashid et al. | ICML | — |
+| 2018 | QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning | Tabish Rashid et al. | ICML | [arXiv:1803.11485](https://arxiv.org/abs/1803.11485) |
 | 2018 | Sim-to-Real: Learning Agile Locomotion for Quadruped Robots | Jie Tan et al. | RSS | [arXiv:1804.10332](https://arxiv.org/abs/1804.10332) |
 | 2018 | Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor | Tuomas Haarnoja et al. | ICML | [arXiv:1801.01290](https://arxiv.org/abs/1801.01290) |
-| 2018 | Value-Decomposition Networks For Cooperative Multi-Agent Learning | Peter Sunehag et al. | AAMAS | — |
+| 2018 | Value-Decomposition Networks For Cooperative Multi-Agent Learning | Peter Sunehag et al. | AAMAS | [arXiv:1706.05296](https://arxiv.org/abs/1706.05296) |
 | 2018 | World Models | David Ha & Jürgen Schmidhuber | Preprint | [arXiv:1803.10122](https://arxiv.org/abs/1803.10122) |
 | 2019 | Behavior Regularized Offline Reinforcement Learning | Yifan Wu et al. | Preprint | [arXiv:1911.11361](https://arxiv.org/abs/1911.11361) |
 | 2019 | Benchmarking Batch Deep Reinforcement Learning Algorithms | Scott Fujimoto et al. | Preprint | [arXiv:1910.01708](https://arxiv.org/abs/1910.01708) |
 | 2019 | Dota 2 with Large Scale Deep Reinforcement Learning | OpenAI et al. | Preprint | [arXiv:1912.06680](https://arxiv.org/abs/1912.06680) |
 | 2019 | Grandmaster Level in StarCraft II Using Multi-Agent Reinforcement Learning | Oriol Vinyals et al. | Nature | [DOI:10.1038/s41586-019-1724-z](https://doi.org/10.1038/s41586-019-1724-z) |
 | 2019 | Learning Agile and Dynamic Motor Skills for Legged Robots | Jemin Hwangbo et al. | Science Robotics | [arXiv:1901.08652](https://arxiv.org/abs/1901.08652) |
-| 2019 | Learning Latent Dynamics for Planning from Pixels | Danijar Hafner et al. | ICML | — |
-| 2019 | Learning to Control Self-Assembling Morphologies: A Study of Generalization via Modularity | Deepak Pathak et al. | NeurIPS | — |
-| 2019 | Off-Policy Deep Reinforcement Learning without Exploration | Scott Fujimoto et al. | ICML | — |
+| 2019 | Learning Latent Dynamics for Planning from Pixels | Danijar Hafner et al. | ICML | [arXiv:1811.04551](https://arxiv.org/abs/1811.04551) |
+| 2019 | Learning to Control Self-Assembling Morphologies: A Study of Generalization via Modularity | Deepak Pathak et al. | NeurIPS | [arXiv:1902.05546](https://arxiv.org/abs/1902.05546) |
+| 2019 | Off-Policy Deep Reinforcement Learning without Exploration | Scott Fujimoto et al. | ICML | [arXiv:1812.02900](https://arxiv.org/abs/1812.02900) |
 | 2019 | Quantifying Generalization in Reinforcement Learning | Karl Cobbe et al. | ICML | [PMLR](https://proceedings.mlr.press/v97/cobbe19a.html) |
 | 2019 | Solving Rubik's Cube with a Robot Hand | OpenAI et al. | Preprint | [arXiv:1910.07113](https://arxiv.org/abs/1910.07113) |
-| 2019 | The StarCraft Multi-Agent Challenge | Mikayel Samvelyan et al. | AAMAS | — |
-| 2019 | When to Trust Your Model: Model-Based Policy Optimization | Michael Janner et al. | NeurIPS | — |
+| 2019 | The StarCraft Multi-Agent Challenge | Mikayel Samvelyan et al. | AAMAS | [arXiv:1902.04043](https://arxiv.org/abs/1902.04043) |
+| 2019 | When to Trust Your Model: Model-Based Policy Optimization | Michael Janner et al. | NeurIPS | [arXiv:1906.08253](https://arxiv.org/abs/1906.08253) |
 | 2020 | AWAC: Accelerating Online Reinforcement Learning with Offline Datasets | Ashvin Nair et al. | Preprint | [arXiv:2006.09359](https://arxiv.org/abs/2006.09359) |
 | 2020 | Conservative Q-Learning for Offline Reinforcement Learning | Aviral Kumar et al. | NeurIPS | [arXiv:2006.04779](https://arxiv.org/abs/2006.04779) |
 | 2020 | D4RL: Datasets for Deep Data-Driven Reinforcement Learning | Justin Fu et al. | Preprint | [arXiv:2004.07219](https://arxiv.org/abs/2004.07219) |
 | 2020 | Dream to Control: Learning Behaviors by Latent Imagination | Danijar Hafner et al. | ICLR | [arXiv:1912.01603](https://arxiv.org/abs/1912.01603) |
-| 2020 | Emergent Tool Use From Multi-Agent Autocurricula | Bowen Baker et al. | ICLR | — |
-| 2020 | Implementation Matters in Deep Policy Gradients: A Case Study on PPO and TRPO | Logan Engstrom et al. | ICLR | — |
+| 2020 | Emergent Tool Use From Multi-Agent Autocurricula | Bowen Baker et al. | ICLR | [arXiv:1909.07528](https://arxiv.org/abs/1909.07528) |
+| 2020 | Implementation Matters in Deep Policy Gradients: A Case Study on PPO and TRPO | Logan Engstrom et al. | ICLR | [arXiv:2005.12729](https://arxiv.org/abs/2005.12729) |
 | 2020 | Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model | Julian Schrittwieser et al. | Nature | [arXiv:1911.08265](https://arxiv.org/abs/1911.08265) |
 | 2020 | Mastering Complex Control in MOBA Games with Deep Reinforcement Learning | Deheng Ye et al. | AAAI | [arXiv:1912.09729](https://arxiv.org/abs/1912.09729) |
-| 2020 | MOPO: Model-based Offline Policy Optimization | Tianhe Yu et al. | NeurIPS | — |
-| 2020 | MOReL: Model-Based Offline Reinforcement Learning | Rahul Kidambi et al. | NeurIPS | — |
-| 2020 | Sample Factory: Egocentric 3D Control from Pixels at 100000 FPS with Asynchronous Reinforcement Learning | Aleksei Petrenko et al. | ICML | — |
+| 2020 | MOPO: Model-based Offline Policy Optimization | Tianhe Yu et al. | NeurIPS | [arXiv:2005.13239](https://arxiv.org/abs/2005.13239) |
+| 2020 | MOReL: Model-Based Offline Reinforcement Learning | Rahul Kidambi et al. | NeurIPS | [arXiv:2005.05951](https://arxiv.org/abs/2005.05951) |
+| 2020 | Sample Factory: Egocentric 3D Control from Pixels at 100000 FPS with Asynchronous Reinforcement Learning | Aleksei Petrenko et al. | ICML | [arXiv:2006.11751](https://arxiv.org/abs/2006.11751) |
 | 2020 | Towards Playing Full MOBA Games with Deep Reinforcement Learning | Deheng Ye et al. | NeurIPS | [arXiv:2011.12692](https://arxiv.org/abs/2011.12692) |
 | 2021 | A Minimalist Approach to Offline Reinforcement Learning | Scott Fujimoto & Shixiang Shane Gu | NeurIPS | [arXiv:2106.06860](https://arxiv.org/abs/2106.06860) |
 | 2021 | Decision Transformer: Reinforcement Learning via Sequence Modeling | Lili Chen et al. | NeurIPS | [arXiv:2106.01345](https://arxiv.org/abs/2106.01345) |
-| 2021 | IQ-Learn: Inverse soft-Q Learning for Imitation | Divyansh Garg et al. | NeurIPS | — |
-| 2021 | Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning | Viktor Makoviychuk et al. | NeurIPS Datasets & Benchmarks | — |
-| 2021 | Mastering Atari Games with Limited Data | Weirui Ye et al. | NeurIPS | — |
-| 2021 | Mastering Atari with Discrete World Models | Danijar Hafner et al. | ICLR | — |
-| 2021 | Offline Reinforcement Learning as One Big Sequence Modeling Problem | Michael Janner et al. | NeurIPS | — |
-| 2021 | Phasic Policy Gradient | Karl Cobbe et al. | ICML | — |
-| 2021 | What Matters In On-Policy Reinforcement Learning? A Large-Scale Empirical Study | Marcin Andrychowicz et al. | ICLR | — |
-| 2022 | A Generalist Agent | Scott Reed et al. | TMLR | — |
-| 2022 | CleanRL: High-quality Single-file Implementations of Deep Reinforcement Learning Algorithms | Shengyi Huang et al. | JMLR | — |
+| 2021 | IQ-Learn: Inverse soft-Q Learning for Imitation | Divyansh Garg et al. | NeurIPS | [arXiv:2106.12142](https://arxiv.org/abs/2106.12142) |
+| 2021 | Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning | Viktor Makoviychuk et al. | NeurIPS Datasets & Benchmarks | [arXiv:2108.10470](https://arxiv.org/abs/2108.10470) |
+| 2021 | Mastering Atari Games with Limited Data | Weirui Ye et al. | NeurIPS | [arXiv:2111.00210](https://arxiv.org/abs/2111.00210) |
+| 2021 | Mastering Atari with Discrete World Models | Danijar Hafner et al. | ICLR | [arXiv:2010.02193](https://arxiv.org/abs/2010.02193) |
+| 2021 | Offline Reinforcement Learning as One Big Sequence Modeling Problem | Michael Janner et al. | NeurIPS | [arXiv:2106.02039](https://arxiv.org/abs/2106.02039) |
+| 2021 | Phasic Policy Gradient | Karl Cobbe et al. | ICML | [arXiv:2009.04416](https://arxiv.org/abs/2009.04416) |
+| 2021 | What Matters In On-Policy Reinforcement Learning? A Large-Scale Empirical Study | Marcin Andrychowicz et al. | ICLR | [arXiv:2006.05990](https://arxiv.org/abs/2006.05990) |
+| 2022 | A Generalist Agent | Scott Reed et al. | TMLR | [arXiv:2205.06175](https://arxiv.org/abs/2205.06175) |
+| 2022 | CleanRL: High-quality Single-file Implementations of Deep Reinforcement Learning Algorithms | Shengyi Huang et al. | JMLR | [arXiv:2111.08819](https://arxiv.org/abs/2111.08819) |
 | 2022 | Human-level play in the game of Diplomacy by combining language models with strategic reasoning | Meta Fundamental AI Research Diplomacy Team (FAIR) et al. | Science | [DOI:10.1126/science.ade9097](https://doi.org/10.1126/science.ade9097) |
 | 2022 | JueWu-MC: Playing Minecraft with Sample-Efficient Hierarchical Reinforcement Learning | Zichuan Lin et al. | IJCAI | [arXiv:2112.04907](https://arxiv.org/abs/2112.04907) |
 | 2022 | Offline Reinforcement Learning with Implicit Q-Learning | Ilya Kostrikov et al. | ICLR | [arXiv:2110.06169](https://arxiv.org/abs/2110.06169) |
-| 2022 | The Surprising Effectiveness of PPO in Cooperative, Multi-Agent Games | Chao Yu et al. | NeurIPS | — |
+| 2022 | The Surprising Effectiveness of PPO in Cooperative, Multi-Agent Games | Chao Yu et al. | NeurIPS | [arXiv:2103.01955](https://arxiv.org/abs/2103.01955) |
 | 2022 | TransDreamer: Reinforcement Learning with Transformer World Models | Chang Chen et al. | Preprint | [arXiv:2202.09481](https://arxiv.org/abs/2202.09481) |
-| 2023 | Mastering the Game of No-Press Diplomacy via Human-Regularized Reinforcement Learning and Planning | Anton Bakhtin et al. | ICLR | — |
-| 2024 | Diffusion for World Modeling: Visual Details Matter in Atari | Eloi Alonso et al. | NeurIPS | — |
-| 2024 | TD-MPC2: Scalable, Robust World Models for Continuous Control | Nicklas Hansen et al. | ICLR | — |
+| 2023 | Mastering the Game of No-Press Diplomacy via Human-Regularized Reinforcement Learning and Planning | Anton Bakhtin et al. | ICLR | [arXiv:2210.05492](https://arxiv.org/abs/2210.05492) |
+| 2024 | Diffusion for World Modeling: Visual Details Matter in Atari | Eloi Alonso et al. | NeurIPS | [arXiv:2405.12399](https://arxiv.org/abs/2405.12399) |
+| 2024 | TD-MPC2: Scalable, Robust World Models for Continuous Control | Nicklas Hansen et al. | ICLR | [arXiv:2310.16828](https://arxiv.org/abs/2310.16828) |
 | 2025 | Mastering Diverse Control Tasks through World Models | Danijar Hafner et al. | Nature | [DOI:10.1038/s41586-025-08744-2](https://doi.org/10.1038/s41586-025-08744-2) |
 
 ### Era III (2020–2023): Preference Post-Training (RLHF & Direct Alignment)
@@ -174,9 +175,9 @@ Every paper below is maintained in `papers/modern_rl.bib` and grouped by its pri
 | 2022 | Training Language Models to Follow Instructions with Human Feedback | Long Ouyang et al. | NeurIPS | [arXiv:2203.02155](https://arxiv.org/abs/2203.02155) |
 | 2023 | Direct Preference Optimization: Your Language Model is Secretly a Reward Model | Rafael Rafailov et al. | NeurIPS | [arXiv:2305.18290](https://arxiv.org/abs/2305.18290) |
 | 2023 | Scaling Laws for Reward Model Overoptimization | Leo Gao et al. | ICML | [arXiv:2210.10760](https://arxiv.org/abs/2210.10760) |
-| 2024 | Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study | Shusheng Xu et al. | ICML | — |
+| 2024 | Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study | Shusheng Xu et al. | ICML | [arXiv:2404.10719](https://arxiv.org/abs/2404.10719) |
 | 2024 | RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback | Harrison Lee et al. | ICML | [arXiv:2309.00267](https://arxiv.org/abs/2309.00267) |
-| 2024 | Self-Rewarding Language Models | Weizhe Yuan et al. | ICML | — |
+| 2024 | Self-Rewarding Language Models | Weizhe Yuan et al. | ICML | [arXiv:2401.10020](https://arxiv.org/abs/2401.10020) |
 | 2024 | Tulu 3: Pushing Frontiers in Open Language Model Post-Training | Nathan Lambert et al. | Preprint | [arXiv:2411.15124](https://arxiv.org/abs/2411.15124) |
 | 2024 | Understanding the performance gap between online and offline alignment algorithms | Yunhao Tang et al. | Preprint | [arXiv:2405.08448](https://arxiv.org/abs/2405.08448) |
 
@@ -187,21 +188,21 @@ Every paper below is maintained in `papers/modern_rl.bib` and grouped by its pri
 | Year | Paper | Authors | Venue | Link / ID |
 |:---:|---|---|---|---:|
 | 2022 | Solving Math Word Problems with Process- and Outcome-Based Feedback | Jonathan Uesato et al. | Preprint | [arXiv:2211.14275](https://arxiv.org/abs/2211.14275) |
-| 2022 | STaR: Bootstrapping Reasoning With Reasoning | Eric Zelikman et al. | NeurIPS | — |
-| 2023 | ReAct: Synergizing Reasoning and Acting in Language Models | Shunyu Yao et al. | ICLR | — |
+| 2022 | STaR: Bootstrapping Reasoning With Reasoning | Eric Zelikman et al. | NeurIPS | [arXiv:2203.14465](https://arxiv.org/abs/2203.14465) |
+| 2023 | ReAct: Synergizing Reasoning and Acting in Language Models | Shunyu Yao et al. | ICLR | [arXiv:2210.03629](https://arxiv.org/abs/2210.03629) |
 | 2023 | RLTF: Reinforcement Learning from Unit Test Feedback | Jiate Liu et al. | TMLR | [arXiv:2307.04349](https://arxiv.org/abs/2307.04349) |
-| 2023 | Self-Consistency Improves Chain of Thought Reasoning in Language Models | Xuezhi Wang et al. | ICLR | — |
-| 2023 | Toolformer: Language Models Can Teach Themselves to Use Tools | Timo Schick et al. | NeurIPS | — |
-| 2024 | AgentBench: Evaluating LLMs as Agents | Xiao Liu et al. | ICLR | — |
+| 2023 | Self-Consistency Improves Chain of Thought Reasoning in Language Models | Xuezhi Wang et al. | ICLR | [arXiv:2203.11171](https://arxiv.org/abs/2203.11171) |
+| 2023 | Toolformer: Language Models Can Teach Themselves to Use Tools | Timo Schick et al. | NeurIPS | [arXiv:2302.04761](https://arxiv.org/abs/2302.04761) |
+| 2024 | AgentBench: Evaluating LLMs as Agents | Xiao Liu et al. | ICLR | [arXiv:2308.03688](https://arxiv.org/abs/2308.03688) |
 | 2024 | DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models | Zhihong Shao et al. | Preprint | [arXiv:2402.03300](https://arxiv.org/abs/2402.03300) |
 | 2024 | Genie: Generative Interactive Environments | Jake Bruce et al. | ICML | [arXiv:2402.15391](https://arxiv.org/abs/2402.15391) |
 | 2024 | Learning to Reason with LLMs | OpenAI | OpenAI release announcement | [OpenAI](https://openai.com/index/learning-to-reason-with-llms/) |
 | 2024 | Let's Verify Step by Step | Hunter Lightman et al. | ICLR | [arXiv:2305.20050](https://arxiv.org/abs/2305.20050) |
-| 2024 | Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations | Peiyi Wang et al. | ACL | — |
+| 2024 | Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations | Peiyi Wang et al. | ACL | [arXiv:2312.08935](https://arxiv.org/abs/2312.08935) |
 | 2024 | More Agents Is All You Need | Junyou Li et al. | TMLR | [arXiv:2402.05120](https://arxiv.org/abs/2402.05120) |
-| 2024 | OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments | Tianbao Xie et al. | NeurIPS | — |
-| 2024 | SWE-bench: Can Language Models Resolve Real-World GitHub Issues? | Carlos E. Jimenez et al. | ICLR | — |
-| 2024 | WebArena: A Realistic Web Environment for Building Autonomous Agents | Shuyan Zhou et al. | ICLR | — |
+| 2024 | OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments | Tianbao Xie et al. | NeurIPS | [arXiv:2404.07972](https://arxiv.org/abs/2404.07972) |
+| 2024 | SWE-bench: Can Language Models Resolve Real-World GitHub Issues? | Carlos E. Jimenez et al. | ICLR | [arXiv:2310.06770](https://arxiv.org/abs/2310.06770) |
+| 2024 | WebArena: A Realistic Web Environment for Building Autonomous Agents | Shuyan Zhou et al. | ICLR | [arXiv:2307.13854](https://arxiv.org/abs/2307.13854) |
 | 2025 | Absolute Zero: Reinforced Self-play Reasoning with Zero Data | Andrew Zhao et al. | Preprint | [arXiv:2505.03335](https://arxiv.org/abs/2505.03335) |
 | 2025 | DAPO: An Open-Source LLM Reinforcement Learning System at Scale | Qiying Yu et al. | Preprint | [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) |
 | 2025 | DeepSeek-R1 Incentivizes Reasoning in LLMs through Reinforcement Learning | DeepSeek-AI et al. | Nature | [DOI:10.1038/s41586-025-09422-z](https://doi.org/10.1038/s41586-025-09422-z) |
@@ -223,18 +224,18 @@ Every paper below is maintained in `papers/modern_rl.bib` and grouped by its pri
 
 | Year | Paper | Authors | Venue | Link / ID |
 |:---:|---|---|---|---:|
-| 2017 | Constrained Policy Optimization | Joshua Achiam et al. | ICML | — |
+| 2017 | Constrained Policy Optimization | Joshua Achiam et al. | ICML | [arXiv:1705.10528](https://arxiv.org/abs/1705.10528) |
 | 2018 | Learning Dexterous In-Hand Manipulation | OpenAI et al. | Preprint | [arXiv:1808.00177](https://arxiv.org/abs/1808.00177) |
-| 2018 | QT-Opt: Scalable Deep Reinforcement Learning for Vision-Based Robotic Manipulation | Dmitry Kalashnikov et al. | CoRL | — |
+| 2018 | QT-Opt: Scalable Deep Reinforcement Learning for Vision-Based Robotic Manipulation | Dmitry Kalashnikov et al. | CoRL | [arXiv:1806.10293](https://arxiv.org/abs/1806.10293) |
 | 2018 | The Artificial Intelligence Clinician learns optimal treatment strategies for sepsis in intensive care | Matthieu Komorowski et al. | Nature Medicine | [DOI:10.1038/s41591-018-0213-5](https://doi.org/10.1038/s41591-018-0213-5) |
-| 2019 | CoLight: Learning Network-level Cooperation for Traffic Signal Control | Hua Wei et al. | ACM CIKM | — |
+| 2019 | CoLight: Learning Network-level Cooperation for Traffic Signal Control | Hua Wei et al. | ACM CIKM | [arXiv:1905.05717](https://arxiv.org/abs/1905.05717) |
 | 2020 | FinRL: A Deep Reinforcement Learning Library for Automated Stock Trading in Quantitative Finance | Xiao-Yang Liu et al. | Preprint | [arXiv:2011.09607](https://arxiv.org/abs/2011.09607) |
 | 2021 | A graph placement methodology for fast chip design | Azalia Mirhoseini et al. | Nature | [DOI:10.1038/s41586-021-03544-w](https://doi.org/10.1038/s41586-021-03544-w) |
-| 2022 | Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning | Nikita Rudin et al. | CoRL | — |
-| 2023 | Diffusion Policy: Visuomotor Policy Learning via Action Diffusion | Cheng Chi et al. | RSS | — |
-| 2023 | RT-1: Robotics Transformer for Real-World Control at Scale | Anthony Brohan et al. | RSS | — |
-| 2023 | RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control | Anthony Brohan et al. | CoRL | — |
-| 2024 | Open X-Embodiment: Robotic Learning Datasets and RT-X Models | Open X-Embodiment Collaboration et al. | ICRA | — |
+| 2022 | Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning | Nikita Rudin et al. | CoRL | [arXiv:2109.11978](https://arxiv.org/abs/2109.11978) |
+| 2023 | Diffusion Policy: Visuomotor Policy Learning via Action Diffusion | Cheng Chi et al. | RSS | [arXiv:2303.04137](https://arxiv.org/abs/2303.04137) |
+| 2023 | RT-1: Robotics Transformer for Real-World Control at Scale | Anthony Brohan et al. | RSS | [arXiv:2212.06817](https://arxiv.org/abs/2212.06817) |
+| 2023 | RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control | Anthony Brohan et al. | CoRL | [arXiv:2307.15818](https://arxiv.org/abs/2307.15818) |
+| 2024 | Open X-Embodiment: Robotic Learning Datasets and RT-X Models | Open X-Embodiment Collaboration et al. | ICRA | [arXiv:2310.08864](https://arxiv.org/abs/2310.08864) |
 | 2024 | Real-World Humanoid Locomotion with Reinforcement Learning | Ilija Radosavovic et al. | Science Robotics | [DOI:10.1126/scirobotics.adi9579](https://doi.org/10.1126/scirobotics.adi9579) |
 | 2024 | Solving olympiad geometry without human demonstrations | Trieu H. Trinh et al. | Nature | [DOI:10.1038/s41586-023-06747-5](https://doi.org/10.1038/s41586-023-06747-5) |
 
@@ -261,6 +262,12 @@ Every paper below is maintained in `papers/modern_rl.bib` and grouped by its pri
 - **[`papers/modern_rl.bib`](papers/modern_rl.bib)** — Clean, 7-bit ASCII BibTeX catalog covering all curated primary sources.
 - **[`papers/papers_catalog.csv`](papers/papers_catalog.csv)** — UTF-8 machine-readable table (`cite_key`, `year`, `category`, `title`, `authors`, `venue`, `doi_or_url`) with complete author lists.
 - **[`assets/modern_rl_taxonomy.png`](assets/modern_rl_taxonomy.png)** — High-resolution taxonomy diagram mapping methodological lineages vs. cross-era functional analogies.
+
+---
+
+## Corrections & Contributions
+
+Authors and readers are welcome to open an issue or pull request to correct metadata, update archival venues, add code or project links, or suggest missing primary sources that mark a substantive shift in prior competence, evaluator fidelity, or transition access.
 
 ---
 
