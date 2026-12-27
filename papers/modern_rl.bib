@@ -1,7 +1,12 @@
 %% =====================================================================
 %% Awesome Modern Reinforcement Learning (Awesome-Modern-RL)
-%% Continuously Curated BibTeX Catalog of Primary Sources
+%% Curated BibTeX Catalog (154 Primary Sources, 2015--2026)
+%% Ordered by taxonomy section, publication year, and title.
 %% =====================================================================
+
+%% ---------------------------------------------------------------------
+%% Foundational Context & Surveys
+%% ---------------------------------------------------------------------
 
 @article{mnih2015human,
   author       = {Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and Rusu, Andrei A. and Veness, Joel and Bellemare, Marc G. and Graves, Alex and Riedmiller, Martin and Fidjeland, Andreas K. and Ostrovski, Georg and Petersen, Stig and Beattie, Charles and Sadik, Amir and Antonoglou, Ioannis and King, Helen and Kumaran, Dharshan and Wierstra, Daan and Legg, Shane and Hassabis, Demis},
@@ -15,473 +20,13 @@
   url          = {https://www.nature.com/articles/nature14236}
 }
 
-@inproceedings{mnih2016asynchronous,
-  author       = {Mnih, Volodymyr and Badia, Adri{\`a} Puigdom{\`e}nech and Mirza, Mehdi and Graves, Alex and Lillicrap, Timothy P. and Harley, Tim and Silver, David and Kavukcuoglu, Koray},
-  title        = {Asynchronous Methods for Deep Reinforcement Learning},
+@inproceedings{schulman2015trpo,
+  author       = {Schulman, John and Levine, Sergey and Moritz, Philipp and Jordan, Michael and Abbeel, Pieter},
+  title        = {Trust Region Policy Optimization},
   booktitle    = {Proc. ICML},
-  year         = {2016},
-  url          = {https://arxiv.org/abs/1602.01783}
-}
-
-@misc{schulman2017proximal,
-  author       = {Schulman, John and Wolski, Filip and Dhariwal, Prafulla and Radford, Alec and Klimov, Oleg},
-  title        = {Proximal Policy Optimization Algorithms},
-  howpublished = {arXiv:1707.06347},
-  year         = {2017},
-  url          = {https://arxiv.org/abs/1707.06347}
-}
-
-@inproceedings{lillicrap2016continuous,
-  author       = {Lillicrap, Timothy P. and Hunt, Jonathan J. and Pritzel, Alexander and Heess, Nicolas and Erez, Tom and Tassa, Yuval and Silver, David and Wierstra, Daan},
-  title        = {Continuous Control with Deep Reinforcement Learning},
-  booktitle    = {Proc. ICLR},
-  year         = {2016},
-  url          = {https://arxiv.org/abs/1509.02971}
-}
-
-@inproceedings{fujimoto2018addressing,
-  author       = {Fujimoto, Scott and van Hoof, Herke and Meger, David},
-  title        = {Addressing Function Approximation Error in Actor--Critic Methods},
-  booktitle    = {Proc. ICML},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1802.09477}
-}
-
-@inproceedings{haarnoja2018soft,
-  author       = {Haarnoja, Tuomas and Zhou, Aurick and Abbeel, Pieter and Levine, Sergey},
-  title        = {Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor},
-  booktitle    = {Proc. ICML},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1801.01290}
-}
-
-@inproceedings{horgan2018distributed,
-  author       = {Horgan, Dan and Quan, John and Budden, David and Barth-Maron, Gabriel and Hessel, Matteo and van Hasselt, Hado and Silver, David},
-  title        = {Distributed Prioritized Experience Replay},
-  booktitle    = {Proc. ICLR},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1803.00933}
-}
-
-@inproceedings{espeholt2018impala,
-  author       = {Espeholt, Lasse and Soyer, Hubert and Munos, R{\'e}mi and Simonyan, Karen and Mnih, Volodymyr and Ward, Tom and Doron, Yotam and Firoiu, Vlad and Harley, Tim and Dunning, Iain and Legg, Shane and Kavukcuoglu, Koray},
-  title        = {{IMPALA}: Scalable Distributed Deep-{RL} with Importance Weighted Actor-Learner Architectures},
-  booktitle    = {Proc. ICML},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1802.01561}
-}
-
-@inproceedings{kumar2020conservative,
-  author       = {Kumar, Aviral and Zhou, Aurick and Tucker, George and Levine, Sergey},
-  title        = {Conservative {Q-Learning} for Offline Reinforcement Learning},
-  booktitle    = {Proc. NeurIPS, vol. 33},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/2006.04779}
-}
-
-@inproceedings{fujimoto2021minimalist,
-  author       = {Fujimoto, Scott and Gu, Shixiang Shane},
-  title        = {A Minimalist Approach to Offline Reinforcement Learning},
-  booktitle    = {Proc. NeurIPS, vol. 34},
-  pages        = {20132--20145},
-  year         = {2021},
-  url          = {https://arxiv.org/abs/2106.06860}
-}
-
-@inproceedings{kostrikov2022offline,
-  author       = {Kostrikov, Ilya and Nair, Ashvin and Levine, Sergey},
-  title        = {Offline Reinforcement Learning with Implicit {Q-Learning}},
-  booktitle    = {Proc. ICLR},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2110.06169}
-}
-
-@inproceedings{chen2021decision,
-  author       = {Chen, Lili and Lu, Kevin and Rajeswaran, Aravind and Lee, Kimin and Grover, Aditya and Laskin, Michael and Abbeel, Pieter and Srinivas, Aravind and Mordatch, Igor},
-  title        = {Decision Transformer: Reinforcement Learning via Sequence Modeling},
-  booktitle    = {Proc. NeurIPS, vol. 34},
-  year         = {2021},
-  url          = {https://arxiv.org/abs/2106.01345}
-}
-
-@inproceedings{chua2018deep,
-  author       = {Chua, Kurtland and Calandra, Roberto and McAllister, Rowan and Levine, Sergey},
-  title        = {Deep Reinforcement Learning in a Handful of Trials Using Probabilistic Dynamics Models},
-  booktitle    = {Proc. NeurIPS, vol. 31},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1805.12114}
-}
-
-@misc{ha2018world,
-  author       = {Ha, David and Schmidhuber, J{\"u}rgen},
-  title        = {World Models},
-  howpublished = {arXiv:1803.10122},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1803.10122}
-}
-
-@inproceedings{hafner2020dream,
-  author       = {Hafner, Danijar and Lillicrap, Timothy and Ba, Jimmy and Norouzi, Mohammad},
-  title        = {Dream to Control: Learning Behaviors by Latent Imagination},
-  booktitle    = {Proc. ICLR},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/1912.01603}
-}
-
-@article{schrittwieser2020mastering,
-  author       = {Schrittwieser, Julian and Antonoglou, Ioannis and Hubert, Thomas and Simonyan, Karen and Sifre, Laurent and Schmitt, Simon and Guez, Arthur and Lockhart, Edward and Hassabis, Demis and Graepel, Thore and Lillicrap, Timothy and Silver, David},
-  title        = {Mastering {Atari}, {Go}, Chess and {Shogi} by Planning with a Learned Model},
-  journal      = {Nature},
-  volume       = {588},
-  pages        = {604--609},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/1911.08265}
-}
-
-@article{hafner2025mastering,
-  author       = {Hafner, Danijar and Pasukonis, Jurgis and Ba, Jimmy and Lillicrap, Timothy},
-  title        = {Mastering Diverse Control Tasks through World Models},
-  journal      = {Nature},
-  volume       = {640},
-  pages        = {647--653},
-  year         = {2025},
-  doi          = {10.1038/s41586-025-08744-2},
-  url          = {https://www.nature.com/articles/s41586-025-08744-2}
-}
-
-@inproceedings{bruce2024genie,
-  author       = {Bruce, Jake and Dennis, Michael and Edwards, Ashley and Parker-Holder, Jack and Shi, Yuge and Hughes, Edward and Lai, Matthew and Mavalankar, Aditi and Steigerwald, Richie and Apps, Chris and Aytar, Yusuf and Bechtle, Sarah and Behbahani, Feryal and Chan, Stephanie and Heess, Nicolas and Gonzalez, Lucy and Osindero, Simon and Ozair, Sherjil and Reed, Scott and Zhang, Jingwei},
-  title        = {{Genie}: Generative Interactive Environments},
-  booktitle    = {Proc. ICML},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2402.15391}
-}
-
-@inproceedings{cobbe2019coinrun,
-  author       = {Cobbe, Karl and Klimov, Oleg and Hesse, Chris and Kim, Taehoon and Schulman, John},
-  title        = {Quantifying Generalization in Reinforcement Learning},
-  booktitle    = {Proc. ICML},
-  volume       = {97},
-  pages        = {1282--1289},
-  year         = {2019},
-  url          = {https://proceedings.mlr.press/v97/cobbe19a.html},
-  series       = {Proceedings of Machine Learning Research}
-}
-
-@inproceedings{tan2018simreal,
-  author       = {Tan, Jie and Zhang, Tingnan and Coumans, Erwin and Iscen, Atil and Bai, Yunfei and Hafner, Danijar and Bohez, Steven and Vanhoucke, Vincent},
-  title        = {Sim-to-Real: Learning Agile Locomotion for Quadruped Robots},
-  booktitle    = {Proc. RSS},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1804.10332}
-}
-
-@article{hwangbo2019agile,
-  author       = {Hwangbo, Jemin and Lee, Joonho and Dosovitskiy, Alexey and Bellicoso, Dario and Tsounis, Vassilios and Koltun, Vladlen and Hutter, Marco},
-  title        = {Learning Agile and Dynamic Motor Skills for Legged Robots},
-  journal      = {Science Robotics},
-  volume       = {4},
-  number       = {26},
-  pages        = {eaau5872},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1901.08652}
-}
-
-@article{radosavovic2024humanoid,
-  author       = {Radosavovic, Ilija and Xiao, Tete and Zhang, Bike and Darrell, Trevor and Malik, Jitendra and Sreenath, Koushil},
-  title        = {Real-World Humanoid Locomotion with Reinforcement Learning},
-  journal      = {Science Robotics},
-  volume       = {9},
-  number       = {89},
-  pages        = {eadi9579},
-  year         = {2024},
-  doi          = {10.1126/scirobotics.adi9579},
-  url          = {https://arxiv.org/abs/2303.03381}
-}
-
-@misc{akkaya2019rubik,
-  author       = {OpenAI and Akkaya, Ilge and Andrychowicz, Marcin and Chociej, Maciek and Litwin, Mateusz and McGrew, Bob and Petron, Arthur and Paino, Alex and Plappert, Matthias and Powell, Glenn and Ribas, Raphael and Schneider, Jonas and Tezak, Nikolas and Tworek, Jerry and Welinder, Peter and Weng, Lilian and Yuan, Qiming and Zaremba, Wojciech and Zhang, Lei},
-  title        = {Solving {Rubik's Cube} with a Robot Hand},
-  howpublished = {arXiv:1910.07113},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1910.07113}
-}
-
-@misc{berner2019openaifive,
-  author       = {OpenAI and Berner, Christopher and Brockman, Greg and Chan, Brooke and Cheung, Vicki and D{\k{e}}biak, Przemys{\l}aw and Dennison, Christy and Farhi, David and Fischer, Quirin and Hashme, Shariq and Hesse, Chris and J{\'o}zefowicz, Rafal and Gray, Scott and Olsson, Catherine and Pachocki, Jakub and Petrov, Michael and Pinto, Henrique P. de Oliveira and Raiman, Jonathan and Salimans, Tim and Schlatter, Jeremy and Schneider, Jonas and Sidor, Szymon and Sutskever, Ilya and Tang, Jie and Wolski, Filip and Zhang, Susan},
-  title        = {{Dota 2} with Large Scale Deep Reinforcement Learning},
-  howpublished = {arXiv:1912.06680},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1912.06680}
-}
-
-@article{vinyals2019alphastar,
-  author       = {Vinyals, Oriol and Babuschkin, Igor and Czarnecki, Wojciech M. and Mathieu, Michael and Dudzik, Andrew and Chung, Junyoung and Choi, David H. and Powell, Richard and Ewalds, Timo and Georgiev, Petko and Oh, Junho and Horgan, Dan and Kroiss, Manuel and Danihelka, Ivo and Huang, Aja and Sifre, Laurent and Cai, Trevor and Agnew, John and Sulsky, Julian and Tiberi, James and Schrittwieser, Julian and Antonoglou, Ioannis and Silver, David and Kavukcuoglu, Koray},
-  title        = {Grandmaster Level in {StarCraft II} Using Multi-Agent Reinforcement Learning},
-  journal      = {Nature},
-  volume       = {575},
-  pages        = {350--354},
-  year         = {2019},
-  doi          = {10.1038/s41586-019-1724-z},
-  url          = {https://www.nature.com/articles/s41586-019-1724-z}
-}
-
-@inproceedings{henderson2018drlmatters,
-  author       = {Henderson, Peter and Islam, Riashat and Bachman, Philip and Pineau, Joelle and Precup, Doina and Meger, David},
-  title        = {Deep Reinforcement Learning that Matters},
-  booktitle    = {Proc. AAAI},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1709.06560}
-}
-
-@misc{NiTanLiu2025grpo,
-  author       = {Ni, Kangqi and Tan, Zhen and Liu, Zijie and Li, Pingzhi and Chen, Tianlong},
-  title        = {Can {GRPO} Help {LLMs} Transcend Their Pretraining Origin?},
-  howpublished = {arXiv:2510.15990},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2510.15990}
-}
-
-@misc{WachiKinoshita2026relative,
-  author       = {Wachi, Akifumi and Kinoshita, Hirota and Takakura, Shokichi and Higuchi, Rei and Suzuki, Taiji},
-  title        = {A Relative-Budget Theory for Reinforcement Learning with Verifiable Rewards in Large Language Model Reasoning},
-  howpublished = {arXiv:2602.01523},
-  year         = {2026},
-  url          = {https://arxiv.org/abs/2602.01523}
-}
-
-@misc{BarzilaiWolf2026compositional,
-  author       = {Barzilai, Daniel and Wolf, Yotam and Basri, Ronen},
-  title        = {When Is Compositional Reasoning Learnable from Verifiable Rewards?},
-  howpublished = {arXiv:2602.07992},
-  year         = {2026},
-  url          = {https://arxiv.org/abs/2602.07992}
-}
-
-@inproceedings{christiano2017deep,
-  author       = {Christiano, Paul F. and Leike, Jan and Brown, Tom B. and Martic, Miljan and Legg, Shane and Amodei, Dario},
-  title        = {Deep Reinforcement Learning from Human Preferences},
-  booktitle    = {Proc. NeurIPS, vol. 30},
-  year         = {2017},
-  url          = {https://arxiv.org/abs/1706.03741}
-}
-
-@inproceedings{stiennon2020learning,
-  author       = {Stiennon, Nisan and Ouyang, Long and Wu, Jeff and Ziegler, Daniel M. and Lowe, Ryan and Voss, Chelsea and Radford, Alec and Amodei, Dario and Christiano, Paul},
-  title        = {Learning to Summarize from Human Feedback},
-  booktitle    = {Proc. NeurIPS, vol. 33},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/2009.01325}
-}
-
-@misc{nakano2021webgpt,
-  author       = {Nakano, Reiichiro and Hilton, Jacob and Balaji, Suchir and Wu, Jeff and Ouyang, Long and Kim, Christina and Hesse, Christopher and Jain, Shantanu and Kosaraju, Vineet and Saunders, William and others},
-  title        = {{WebGPT}: Browser-Assisted Question-Answering with Human Feedback},
-  howpublished = {arXiv:2112.09332},
-  year         = {2021},
-  url          = {https://arxiv.org/abs/2112.09332}
-}
-
-@inproceedings{ouyang2022training,
-  author       = {Ouyang, Long and Wu, Jeff and Jiang, Xu and Almeida, Diogo and Wainwright, Carroll L. and Mishkin, Pamela and Zhang, Chong and Agarwal, Sandhini and Slama, Katarina and Ray, Alex and Schulman, John and Hilton, Jacob and Kelton, Fraser and Miller, Luke and Simens, Maddie and Askell, Amanda and Welinder, Peter and Christiano, Paul and Leike, Jan and Lowe, Ryan},
-  title        = {Training Language Models to Follow Instructions with Human Feedback},
-  booktitle    = {Proc. NeurIPS, vol. 35},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2203.02155}
-}
-
-@misc{bai2022helpful,
-  author       = {Bai, Yuntao and Jones, Andy and Ndousse, Kamal and Askell, Amanda and Chen, Anna and DasSarma, Nova and Drain, Dawn and Fort, Stanislav and Ganguli, Deep and Henighan, Tom and Joseph, Nicholas and Kadavath, Saurav and Kernion, Jackson and Conerly, Tom and El-Showk, Sheer and Elhage, Nelson and Hatfield-Dodds, Zac and Hernandez, Danny and Hume, Tristan and Johnston, Scott and Kravec, Shauna and Lovitt, Liane and Nanda, Neel and Olsson, Catherine and Amodei, Dario and Brown, Tom and Clark, Jack and McCandlish, Sam and Olah, Chris and Mann, Ben and Kaplan, Jared},
-  title        = {Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback},
-  howpublished = {arXiv:2204.05862},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2204.05862}
-}
-
-@misc{bai2022constitutional,
-  author       = {Bai, Yuntao and Kadavath, Saurav and Kundu, Sandipan and Askell, Amanda and Kernion, Jackson and Jones, Andy and Chen, Anna and Goldie, Anna and Mirhoseini, Azalia and McKinnon, Cameron and others},
-  title        = {Constitutional {AI}: Harmlessness from {AI} Feedback},
-  howpublished = {arXiv:2212.08073},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2212.08073}
-}
-
-@inproceedings{lee2023rlaif,
-  author       = {Lee, Harrison and Phatale, Samrat and Mansoor, Hassan and Mesnard, Thomas and Ferret, Johan and Lu, Kellie and Bishop, Colton and Hall, Ethan and Carbune, Victor and Rastogi, Abhinav and Prakash, Sushant},
-  title        = {{RLAIF} vs.\ {RLHF}: Scaling Reinforcement Learning from Human Feedback with {AI} Feedback},
-  booktitle    = {Proc. ICML},
-  pages        = {26874--26901},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2309.00267}
-}
-
-@inproceedings{gao2022scaling,
-  author       = {Gao, Leo and Schulman, John and Hilton, Jacob},
-  title        = {Scaling Laws for Reward Model Overoptimization},
-  booktitle    = {Proc. ICML},
-  volume       = {202},
-  pages        = {10835--10866},
-  year         = {2023},
-  url          = {https://arxiv.org/abs/2210.10760}
-}
-
-@inproceedings{skalse2022defining,
-  author       = {Skalse, Joar and Howe, Nikolaus H. R. and Krasheninnikov, Dmitrii and Krueger, David},
-  title        = {Defining and Characterizing Reward Hacking},
-  booktitle    = {Proc. NeurIPS, vol. 35},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2209.13085}
-}
-
-@inproceedings{rafailov2023direct,
-  author       = {Rafailov, Rafael and Sharma, Archit and Mitchell, Eric and Ermon, Stefano and Manning, Christopher D. and Finn, Chelsea},
-  title        = {Direct Preference Optimization: Your Language Model is Secretly a Reward Model},
-  booktitle    = {Proc. NeurIPS, vol. 36},
-  year         = {2023},
-  url          = {https://arxiv.org/abs/2305.18290}
-}
-
-@inproceedings{lightman2023lets,
-  author       = {Lightman, Hunter and Kosaraju, Vineet and Burda, Yura and Edwards, Harri and Baker, Bowen and Lee, Teddy and Leike, Jan and Schulman, John and Sutskever, Ilya and Cobbe, Karl},
-  title        = {Let's Verify Step by Step},
-  booktitle    = {Proc. ICLR},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2305.20050}
-}
-
-@misc{uesato2022solving,
-  author       = {Uesato, Jonathan and Kushman, Nate and Kumar, Ramana and Song, Francis and Siegel, Noah and Wang, Lisa and Creswell, Antonia and Irving, Geoffrey and Higgins, Irina},
-  title        = {Solving Math Word Problems with Process- and Outcome-Based Feedback},
-  howpublished = {arXiv:2211.14275},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2211.14275}
-}
-
-@misc{shao2024deepseekmath,
-  author       = {Shao, Zhihong and Wang, Peiyi and Zhu, Qihao and Xu, Runxin and Song, Junxiao and Bi, Xiao and Zhang, Haowei and Zhang, Mingchuan and Li, Y. K. and Wu, Y. and Guo, Daya},
-  title        = {{DeepSeekMath}: Pushing the Limits of Mathematical Reasoning in Open Language Models},
-  howpublished = {arXiv:2402.03300},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2402.03300}
-}
-
-@article{deepseekai2025deepseekr1,
-  author       = {{DeepSeek-AI} and Guo, Daya and Yang, Dejian and Zhang, Haowei and Song, Junxiao and Wang, Peiyi and Zhu, Qihao and Xu, Runxin and Zhang, Ruoyu and Ma, Shirong and Bi, Xiao and others},
-  title        = {{DeepSeek-R1} Incentivizes Reasoning in {LLMs} through Reinforcement Learning},
-  journal      = {Nature},
-  volume       = {645},
-  pages        = {633--638},
-  year         = {2025},
-  doi          = {10.1038/s41586-025-09422-z},
-  url          = {https://www.nature.com/articles/s41586-025-09422-z}
-}
-
-@misc{muennighoff2025s1,
-  author       = {Muennighoff, Niklas and Yang, Zitong and Shi, Weijia and Li, Xiang Lisa and Fei-Fei, Li and Hajishirzi, Hannaneh and Zettlemoyer, Luke and Liang, Percy and Candes, Emmanuel and Hashimoto, Tatsunori},
-  title        = {{s1}: Simple Test-Time Scaling},
-  howpublished = {arXiv:2501.19393},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2501.19393}
-}
-
-@misc{openai2024learning,
-  author       = {{OpenAI}},
-  title        = {Learning to Reason with {LLMs}},
-  howpublished = {OpenAI release announcement},
-  year         = {2024},
-  url          = {https://openai.com/index/learning-to-reason-with-llms/}
-}
-
-@misc{yu2025dapo,
-  author       = {Yu, Qiying and Zhang, Zheng and Zhu, Ruofei and Yuan, Yufeng and Zuo, Xiaochen and Yue, Yu and Dai, Weinan and Fan, Tiantian and others},
-  title        = {{DAPO}: An Open-Source {LLM} Reinforcement Learning System at Scale},
-  howpublished = {arXiv:2503.14476},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2503.14476}
-}
-
-@inproceedings{yue2025does,
-  author       = {Yue, Yang and Chen, Zhiqi and Lu, Rui and Zhao, Andrew and Wang, Zhaokai and Song, Shiji and Huang, Gao},
-  title        = {Does Reinforcement Learning Really Incentivize Reasoning Capacity in {LLMs} Beyond the Base Model?},
-  booktitle    = {Proc. NeurIPS, vol. 38},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2504.13837}
-}
-
-@misc{song2025r1searcher,
-  author       = {Song, Huatong and Jiang, Jinhao and Min, Yingqian and Chen, Jie and Chen, Zhipeng and Zhao, Wayne Xin and Fang, Lei and Wen, Ji-Rong},
-  title        = {{R1-Searcher}: Incentivizing the Search Capability in {LLMs} via Reinforcement Learning},
-  howpublished = {arXiv:2503.05592},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2503.05592}
-}
-
-@misc{jin2025searchr1,
-  author       = {Jin, Bowen and Zeng, Hansi and Yue, Zhenrui and Yoon, Jinsung and Arik, Sercan and Wang, Dong and Zamani, Hamed and Han, Jiawei},
-  title        = {{Search-R1}: Training {LLMs} to Reason and Leverage Search Engines with Reinforcement Learning},
-  howpublished = {arXiv:2503.09516},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2503.09516}
-}
-
-@misc{liu2025webexplorer,
-  author       = {Liu, Junteng and Li, Yunji and Zhang, Chi and Li, Jingyang and Chen, Ali and Ji, Ke and Cheng, Weiyu and Wu, Zijia and Du, Chengyu and Xu, Qidi and Song, Jiayuan and Zhu, Zhengmao and Chen, Wenhu and Zhao, Pengyu and He, Junxian},
-  title        = {{WebExplorer}: Explore and Evolve for Training Long-Horizon Web Agents},
-  howpublished = {arXiv:2509.06501},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2509.06501}
-}
-
-@inproceedings{wu2025webdancer,
-  author       = {Wu, Jialong and Li, Baixuan and Fang, Runnan and Yin, Wenbiao and Zhang, Liwen and Wang, Zhenglin and Tao, Zhengwei and Zhang, Dingchu and Xi, Zekun and Tang, Xiangru and Jiang, Yong and Xie, Pengjun and Huang, Fei and Zhou, Jingren},
-  title        = {{WebDancer}: Towards Autonomous Information Seeking Agency},
-  booktitle    = {Proc. NeurIPS, vol. 38},
-  year         = {2025},
-  url          = {https://proceedings.neurips.cc/paper_files/paper/2025/file/af043aee9cb137785d93195c6cf4cd96-Paper-Conference.pdf}
-}
-
-@misc{yuan2025vcppo,
-  author       = {Yuan, Yufeng and Yue, Yu and Zhu, Ruofei and Fan, Tiantian and Yan, Lin},
-  title        = {What's Behind {PPO}'s Collapse in Long-{CoT}? Value Optimization Holds the Secret},
-  howpublished = {arXiv:2503.01491},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2503.01491}
-}
-
-@article{silver2016mastering,
-  author       = {Silver, David and Huang, Aja and Maddison, Chris J. and Guez, Arthur and Sifre, Laurent and van den Driessche, George and Schrittwieser, Julian and Antonoglou, Ioannis and Panneershelvam, Veda and Lanctot, Marc and Dieleman, Sander and Grewe, Dominik and Nham, John and Kalchbrenner, Nal and Sutskever, Ilya and Lillicrap, Timothy and Leach, Madeleine and Kavukcuoglu, Koray and Graepel, Thore and Hassabis, Demis},
-  title        = {Mastering the Game of {Go} with Deep Neural Networks and Tree Search},
-  journal      = {Nature},
-  volume       = {529},
-  number       = {7587},
-  pages        = {484--489},
-  year         = {2016},
-  doi          = {10.1038/nature16961},
-  url          = {https://www.nature.com/articles/nature16961}
-}
-
-@article{silver2017masteringzero,
-  author       = {Silver, David and Schrittwieser, Julian and Simonyan, Karen and Antonoglou, Ioannis and Huang, Aja and Guez, Arthur and Hubert, Thomas and Baker, Lucas and Lai, Matthew and Bolton, Adrian and Chen, Yutian and Hui, Fan and Sifre, Laurent and van den Driessche, George and Thakoor, Timothy and Kalchbrenner, Nal and Sutskever, Ilya and Graepel, Thore and Kavukcuoglu, Koray and Hassabis, Demis},
-  title        = {Mastering the Game of {Go} without Human Knowledge},
-  journal      = {Nature},
-  volume       = {550},
-  number       = {7676},
-  pages        = {354--359},
-  year         = {2017},
-  doi          = {10.1038/nature24270},
-  url          = {https://www.nature.com/articles/nature24270}
-}
-
-@article{silver2018alphazero,
-  author       = {Silver, David and Hubert, Thomas and Schrittwieser, Julian and Antonoglou, Ioannis and Lai, Matthew and Guez, Arthur and Lanctot, Marc and Sifre, Laurent and Kumaran, Dharshan and Graepel, Thore and Lillicrap, Timothy and Simonyan, Karen and Hassabis, Demis},
-  title        = {A General Reinforcement Learning Algorithm that Masters Chess, {Shogi}, and {Go} through Self-Play},
-  journal      = {Science},
-  volume       = {362},
-  number       = {6419},
-  pages        = {1140--1144},
-  year         = {2018},
-  doi          = {10.1126/science.aar6404},
-  url          = {https://www.science.org/doi/10.1126/science.aar6404}
+  pages        = {1889--1897},
+  year         = {2015},
+  url          = {https://proceedings.mlr.press/v37/schulman15.html}
 }
 
 @article{arulkumaran2017brief,
@@ -507,82 +52,49 @@
 @article{kaufmann2023survey,
   author       = {Kaufmann, Timo and Weng, Paul and Bengs, Viktor and H{\"u}llermeier, Eyke},
   title        = {A Survey of Reinforcement Learning from Human Feedback},
-  journal      = {Transactions on Machine Learning Research},
+  journal      = {Trans. Mach. Learn. Res.},
   year         = {2025},
   url          = {https://arxiv.org/abs/2312.14925}
 }
 
-@misc{ziegler2019fine,
-  author       = {Ziegler, Daniel M. and Stiennon, Nisan and Wu, Jeff and Brown, Tom B. and Radford, Alec and Amodei, Dario and Christiano, Paul and Irving, Geoffrey},
-  title        = {Fine-Tuning Language Models from Human Preferences},
-  howpublished = {arXiv:1909.08593},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1909.08593}
+%% ---------------------------------------------------------------------
+%% Era I (2016--2018): Self-Play & Deep RL Foundations
+%% ---------------------------------------------------------------------
+
+@inproceedings{mnih2016asynchronous,
+  author       = {Mnih, Volodymyr and Badia, Adri{\`a} Puigdom{\`e}nech and Mirza, Mehdi and Graves, Alex and Lillicrap, Timothy P. and Harley, Tim and Silver, David and Kavukcuoglu, Koray},
+  title        = {Asynchronous Methods for Deep Reinforcement Learning},
+  booktitle    = {Proc. ICML},
+  year         = {2016},
+  url          = {https://arxiv.org/abs/1602.01783}
 }
 
-@misc{fu2020d4rl,
-  author       = {Fu, Justin and Kumar, Aviral and Nachum, Ofir and Tucker, George and Levine, Sergey},
-  title        = {{D4RL}: Datasets for Deep Data-Driven Reinforcement Learning},
-  howpublished = {arXiv:2004.07219},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/2004.07219}
+@inproceedings{osband2016deep,
+  author       = {Ian Osband and Charles Blundell and Alexander Pritzel and Benjamin Van Roy},
+  title        = {Deep Exploration via Bootstrapped {DQN}},
+  booktitle    = {Proc. NeurIPS, vol. 29},
+  year         = {2016},
+  url          = {https://arxiv.org/abs/1602.04621}
 }
 
-@inproceedings{anthony2017thinking,
-  author       = {Anthony, Thomas and Tian, Zheng and Barber, David},
-  title        = {Thinking Fast and Slow with Deep Learning and Tree Search},
-  booktitle    = {Proc. NeurIPS, vol. 30},
-  year         = {2017},
-  url          = {https://arxiv.org/abs/1705.08439}
+@inproceedings{schulman2015high,
+  author       = {John Schulman and Philipp Moritz and Sergey Levine and Michael Jordan and Pieter Abbeel},
+  title        = {High-Dimensional Continuous Control Using Generalized Advantage Estimation},
+  booktitle    = {Proc. ICLR},
+  year         = {2016},
+  url          = {https://arxiv.org/abs/1506.02438}
 }
 
-@inproceedings{schulman2015trpo,
-  author       = {Schulman, John and Levine, Sergey and Moritz, Philipp and Jordan, Michael and Abbeel, Pieter},
-  title        = {Trust Region Policy Optimization},
-  booktitle    = {Proceedings of the 32nd Proc. ICML, PMLR 37},
-  pages        = {1889--1897},
-  year         = {2015},
-  url          = {https://proceedings.mlr.press/v37/schulman15.html}
-}
-
-@misc{wei2026backtracking,
-  author       = {Wei, Stanley and Kim, Juno},
-  title        = {Provable Benefits of {RLVR} over {SFT} for Reasoning Models: Learning to Backtrack Efficiently},
-  howpublished = {arXiv:2606.22938},
-  year         = {2026},
-  url          = {https://arxiv.org/abs/2606.22938}
-}
-
-@misc{huang2026implicit,
-  author       = {Huang, Yu and Wen, Zixin and Chi, Yuejie and Wei, Yuting and Singh, Aarti and Liang, Yingbin and Chen, Yuxin},
-  title        = {On the Emergence of Implicit Curriculum in {RLVR} Learning Dynamics},
-  howpublished = {arXiv:2602.14872},
-  year         = {2026},
-  url          = {https://arxiv.org/abs/2602.14872}
-}
-
-@misc{yang2026guidedrlvr,
-  author       = {Yang, Bo and Zhang, Zishuai and Li, Weihua and Zhang, Qinnan and Wen, Sijia and Zhang, Hainan},
-  title        = {Guided-{RLVR}: Guided Exploration in Reinforcement Learning with Verifiable Rewards},
-  howpublished = {arXiv:2610.37041},
-  year         = {2026},
-  url          = {https://arxiv.org/abs/2610.37041}
-}
-
-@misc{yang2026openwebrl,
-  author       = {Yang, Rui and Wu, Qianhui and Chen, Yuxi and Bai, Hao and Yao, Wenlin and Cheng, Hao and Peng, Baolin and Zhang, Huan and Zhang, Tong and Gao, Jianfeng},
-  title        = {{OpenWebRL}: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents},
-  howpublished = {arXiv:2606.02031},
-  year         = {2026},
-  url          = {https://arxiv.org/abs/2606.02031}
-}
-
-@misc{dou2026webcoder,
-  author       = {Dou, Zijun and Yang, Zhen and Liu, Xijun and Zhou, Dongzhuoran and Zeng, Aohan and Tang, Jie},
-  title        = {{WebCoder}: Scaling General Frontend Development with Artifact-Grounded Agentic Reinforcement Learning},
-  howpublished = {arXiv:2610.23104},
-  year         = {2026},
-  url          = {https://arxiv.org/abs/2610.23104}
+@article{silver2016mastering,
+  author       = {Silver, David and Huang, Aja and Maddison, Chris J. and Guez, Arthur and Sifre, Laurent and van den Driessche, George and Schrittwieser, Julian and Antonoglou, Ioannis and Panneershelvam, Veda and Lanctot, Marc and Dieleman, Sander and Grewe, Dominik and Nham, John and Kalchbrenner, Nal and Sutskever, Ilya and Lillicrap, Timothy and Leach, Madeleine and Kavukcuoglu, Koray and Graepel, Thore and Hassabis, Demis},
+  title        = {Mastering the Game of {Go} with Deep Neural Networks and Tree Search},
+  journal      = {Nature},
+  volume       = {529},
+  number       = {7587},
+  pages        = {484--489},
+  year         = {2016},
+  doi          = {10.1038/nature16961},
+  url          = {https://www.nature.com/articles/nature16961}
 }
 
 @inproceedings{bellemare2017distribu,
@@ -595,10 +107,76 @@
   url          = {https://arxiv.org/abs/1707.06887}
 }
 
+@inproceedings{pathak2017curiosit,
+  author       = {Deepak Pathak and Pulkit Agrawal and Alexei A. Efros and Trevor Darrell},
+  title        = {Curiosity-driven Exploration by Self-supervised Prediction},
+  booktitle    = {Proc. ICML},
+  volume       = {70},
+  pages        = {2778--2787},
+  year         = {2017},
+  url          = {https://arxiv.org/abs/1705.05363}
+}
+
+@inproceedings{andrychowicz2017hindsigh,
+  author       = {Marcin Andrychowicz and Filip Wolski and Alex Ray and Jonas Schneider and Rachel Fong and Peter Welinder and Bob McGrew and Josh Tobin and Pieter Abbeel and Wojciech Zaremba},
+  title        = {Hindsight Experience Replay},
+  booktitle    = {Proc. NeurIPS, vol. 30},
+  year         = {2017},
+  url          = {https://arxiv.org/abs/1707.01495}
+}
+
+@article{silver2017masteringzero,
+  author       = {Silver, David and Schrittwieser, Julian and Simonyan, Karen and Antonoglou, Ioannis and Huang, Aja and Guez, Arthur and Hubert, Thomas and Baker, Lucas and Lai, Matthew and Bolton, Adrian and Chen, Yutian and Hui, Fan and Sifre, Laurent and van den Driessche, George and Thakoor, Timothy and Kalchbrenner, Nal and Sutskever, Ilya and Graepel, Thore and Kavukcuoglu, Koray and Hassabis, Demis},
+  title        = {Mastering the Game of {Go} without Human Knowledge},
+  journal      = {Nature},
+  volume       = {550},
+  number       = {7676},
+  pages        = {354--359},
+  year         = {2017},
+  doi          = {10.1038/nature24270},
+  url          = {https://www.nature.com/articles/nature24270}
+}
+
+@misc{schulman2017proximal,
+  author       = {Schulman, John and Wolski, Filip and Dhariwal, Prafulla and Radford, Alec and Klimov, Oleg},
+  title        = {Proximal Policy Optimization Algorithms},
+  howpublished = {arXiv:1707.06347},
+  year         = {2017},
+  url          = {https://arxiv.org/abs/1707.06347}
+}
+
+@inproceedings{anthony2017thinking,
+  author       = {Anthony, Thomas and Tian, Zheng and Barber, David},
+  title        = {Thinking Fast and Slow with Deep Learning and Tree Search},
+  booktitle    = {Proc. NeurIPS, vol. 30},
+  year         = {2017},
+  url          = {https://arxiv.org/abs/1705.08439}
+}
+
+@article{silver2018alphazero,
+  author       = {Silver, David and Hubert, Thomas and Schrittwieser, Julian and Antonoglou, Ioannis and Lai, Matthew and Guez, Arthur and Lanctot, Marc and Sifre, Laurent and Kumaran, Dharshan and Graepel, Thore and Lillicrap, Timothy and Simonyan, Karen and Hassabis, Demis},
+  title        = {A General Reinforcement Learning Algorithm that Masters Chess, {Shogi}, and {Go} through Self-Play},
+  journal      = {Science},
+  volume       = {362},
+  number       = {6419},
+  pages        = {1140--1144},
+  year         = {2018},
+  doi          = {10.1126/science.aar6404},
+  url          = {https://www.science.org/doi/10.1126/science.aar6404}
+}
+
+@inproceedings{henderson2018drlmatters,
+  author       = {Henderson, Peter and Islam, Riashat and Bachman, Philip and Pineau, Joelle and Precup, Doina and Meger, David},
+  title        = {Deep Reinforcement Learning that Matters},
+  booktitle    = {Proc. AAAI},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1709.06560}
+}
+
 @inproceedings{dabney2017distribu,
   author       = {Will Dabney and Mark Rowland and Marc G. Bellemare and R{\'e}mi Munos},
   title        = {Distributional Reinforcement Learning with Quantile Regression},
-  booktitle    = {Proceedings of the 32nd AAAI Conference on Artificial Intelligence (AAAI)},
+  booktitle    = {Proc. AAAI},
   year         = {2018},
   url          = {https://arxiv.org/abs/1710.10044}
 }
@@ -621,6 +199,14 @@
   url          = {https://arxiv.org/abs/1706.10295}
 }
 
+@inproceedings{hessel2017rainbow,
+  author       = {Matteo Hessel and Joseph Modayil and Hado van Hasselt and Tom Schaul and Georg Ostrovski and Will Dabney and Dan Horgan and Bilal Piot and Mohammad Azar and David Silver},
+  title        = {{Rainbow}: Combining Improvements in Deep Reinforcement Learning},
+  booktitle    = {Proc. AAAI},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1710.02298}
+}
+
 @inproceedings{burda2018explorat,
   author       = {Yuri Burda and Harrison Edwards and Amos Storkey and Oleg Klimov},
   title        = {Exploration by Random Network Distillation},
@@ -637,14 +223,6 @@
   url          = {https://arxiv.org/abs/1901.10995}
 }
 
-@inproceedings{osband2016deep,
-  author       = {Ian Osband and Charles Blundell and Alexander Pritzel and Benjamin Van Roy},
-  title        = {Deep Exploration via Bootstrapped {DQN}},
-  booktitle    = {Proc. NeurIPS, vol. 29},
-  year         = {2016},
-  url          = {https://arxiv.org/abs/1602.04621}
-}
-
 @inproceedings{badia2020never,
   author       = {Adri{\`a} Puigdom{\`e}nech Badia and Pablo Sprechmann and Alex Vitvitskyi and Daniel Guo and Bilal Piot and Steven Kapturowski and Olivier Tieleman and Mart{\'\i}n Arjovsky and Alexander Pritzel and Andrew Bolt and Charles Blundell},
   title        = {Never Give Up: Learning Directed Exploration Strategies},
@@ -653,110 +231,16 @@
   url          = {https://arxiv.org/abs/2002.06038}
 }
 
-@inproceedings{pathak2017curiosit,
-  author       = {Deepak Pathak and Pulkit Agrawal and Alexei A. Efros and Trevor Darrell},
-  title        = {Curiosity-driven Exploration by Self-supervised Prediction},
-  booktitle    = {Proc. ICML},
-  volume       = {70},
-  pages        = {2778--2787},
-  year         = {2017},
-  url          = {https://arxiv.org/abs/1705.05363}
-}
+%% ---------------------------------------------------------------------
+%% Era II (2018--2022): Large-Scale RL, World Models & Offline RL
+%% ---------------------------------------------------------------------
 
-@inproceedings{andrychowicz2017hindsigh,
-  author       = {Marcin Andrychowicz and Filip Wolski and Alex Ray and Jonas Schneider and Rachel Fong and Peter Welinder and Bob McGrew and Josh Tobin and Pieter Abbeel and Wojciech Zaremba},
-  title        = {Hindsight Experience Replay},
-  booktitle    = {Proc. NeurIPS, vol. 30},
-  year         = {2017},
-  url          = {https://arxiv.org/abs/1707.01495}
-}
-
-@inproceedings{schulman2015high,
-  author       = {John Schulman and Philipp Moritz and Sergey Levine and Michael Jordan and Pieter Abbeel},
-  title        = {High-Dimensional Continuous Control Using Generalized Advantage Estimation},
+@inproceedings{lillicrap2016continuous,
+  author       = {Lillicrap, Timothy P. and Hunt, Jonathan J. and Pritzel, Alexander and Heess, Nicolas and Erez, Tom and Tassa, Yuval and Silver, David and Wierstra, Daan},
+  title        = {Continuous Control with Deep Reinforcement Learning},
   booktitle    = {Proc. ICLR},
   year         = {2016},
-  url          = {https://arxiv.org/abs/1506.02438}
-}
-
-@inproceedings{janner2019when,
-  author       = {Michael Janner and Justin Fu and Marvin Zhang and Sergey Levine},
-  title        = {When to Trust Your Model: Model-Based Policy Optimization},
-  booktitle    = {Proc. NeurIPS, vol. 32},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1906.08253}
-}
-
-@inproceedings{kidambi2020morel,
-  author       = {Rahul Kidambi and Aravind Rajeswaran and Praneeth Netrapalli and Thorsten Joachims},
-  title        = {{MOReL}: Model-Based Offline Reinforcement Learning},
-  booktitle    = {Proc. NeurIPS, vol. 33},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/2005.05951}
-}
-
-@inproceedings{yu2020mopo,
-  author       = {Tianhe Yu and Garrett Thomas and Lantao Yu and Stefano Ermon and James Zou and Sergey Levine and Chelsea Finn and Tengyu Ma},
-  title        = {{MOPO}: Model-based Offline Policy Optimization},
-  booktitle    = {Proc. NeurIPS, vol. 33},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/2005.13239}
-}
-
-@inproceedings{hansen2023td,
-  author       = {Nicklas Hansen and Hao Su and Xiaolong Wang},
-  title        = {{TD-MPC2}: Scalable, Robust World Models for Continuous Control},
-  booktitle    = {Proc. ICLR},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2310.16828}
-}
-
-@inproceedings{hafner2020masterin,
-  author       = {Danijar Hafner and Timothy Lillicrap and Mohammad Norouzi and Jimmy Ba},
-  title        = {Mastering {Atari} with Discrete World Models},
-  booktitle    = {Proc. ICLR},
-  year         = {2021},
-  url          = {https://arxiv.org/abs/2010.02193}
-}
-
-@misc{chen2022transdre,
-  author       = {Chang Chen and Yi-Fu Wu and Jaesik Yoon and Sungjin Ahn},
-  title        = {{TransDreamer}: Reinforcement Learning with Transformer World Models},
-  howpublished = {arXiv:2202.09481},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2202.09481}
-}
-
-@misc{wu2019behavior,
-  author       = {Yifan Wu and George Tucker and Ofir Nachum},
-  title        = {Behavior Regularized Offline Reinforcement Learning},
-  howpublished = {arXiv:1911.11361},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1911.11361}
-}
-
-@misc{nair2020awac,
-  author       = {Ashvin Nair and Abhishek Gupta and Murtaza Dalal and Sergey Levine},
-  title        = {{AWAC}: Accelerating Online Reinforcement Learning with Offline Datasets},
-  howpublished = {arXiv:2006.09359},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/2006.09359}
-}
-
-@article{reed2022generali,
-  author       = {Scott Reed and Konrad Zolna and Emilio Parisotto and Sergio Gomez Colmenarejo and Alexander Novikov and Gabriel Barth-Maron and Mai Gimenez and Yury Sulsky and Jackie Kay and Jost Tobias Springenberg and Tom Eccles and Jake Bruce and others},
-  title        = {A Generalist Agent},
-  journal      = {Trans. Mach. Learn. Res.},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2205.06175}
-}
-
-@inproceedings{chi2023diffusio,
-  author       = {Cheng Chi and Zhenjia Xu and Siyuan Feng and Eric Cousineau and Yilun Du and Benjamin Burchfiel and Russ Tedrake and Shuran Song},
-  title        = {Diffusion Policy: Visuomotor Policy Learning via Action Diffusion},
-  booktitle    = {Proc. RSS},
-  year         = {2023},
-  url          = {https://arxiv.org/abs/2303.04137}
+  url          = {https://arxiv.org/abs/1509.02971}
 }
 
 @inproceedings{ho2016generati,
@@ -767,86 +251,12 @@
   url          = {https://arxiv.org/abs/1606.03476}
 }
 
-@inproceedings{garg2021iq,
-  author       = {Divyansh Garg and Shuvam Chakraborty and Chris Cundy and Jiaming Song and Matthieu Geist and Stefano Ermon},
-  title        = {IQ-Learn: Inverse soft-Q Learning for Imitation},
-  booktitle    = {Proc. NeurIPS, vol. 34},
-  year         = {2021},
-  url          = {https://arxiv.org/abs/2106.12142}
-}
-
-@inproceedings{lowe2017multi,
-  author       = {Ryan Lowe and Yi Wu and Aviv Tamar and Jean Harb and Pieter Abbeel and Igor Mordatch},
-  title        = {Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments},
-  booktitle    = {Proc. NeurIPS, vol. 30},
-  year         = {2017},
-  url          = {https://arxiv.org/abs/1706.02275}
-}
-
-@inproceedings{rashid2018qmix,
-  author       = {Tabish Rashid and Mikayel Samvelyan and Christian Schroeder de Witt and Gregory Farquhar and Jakob Foerster and Shimon Whiteson},
-  title        = {{QMIX}: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning},
-  booktitle    = {Proc. ICML},
-  volume       = {80},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1803.11485}
-}
-
-@inproceedings{sunehag2017value,
-  author       = {Peter Sunehag and Guy Lever and Audrunas Gruslys and Wojciech Marian Czarnecki and Vinicius Zambaldi and Max Jaderberg and Marc Lanctot and Nicolas Sonnerat and Joel Z. Leibo and Karl Tuyls and Thore Graepel},
-  title        = {Value-Decomposition Networks For Cooperative Multi-Agent Learning},
-  booktitle    = {Proceedings of the 17th International Conference on Autonomous Agents and MultiAgent Systems (AAMAS)},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1706.05296}
-}
-
-@inproceedings{yu2021surprisi,
-  author       = {Chao Yu and Akash Velu and Eugene Vinitsky and Jiaxuan Gao and Yu Wang and Alexandre Bayen and Yi Wu},
-  title        = {The Surprising Effectiveness of {PPO} in Cooperative, Multi-Agent Games},
-  booktitle    = {Proc. NeurIPS, vol. 35},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2103.01955}
-}
-
-@inproceedings{samvelyan2019starcraf,
-  author       = {Mikayel Samvelyan and Tabish Rashid and Christian Schroeder de Witt and Gregory Farquhar and Nantas Nardelli and Tim G. J. Rudner and Chia-Man Hung and Philip H. S. Torr and Jakob Foerster and Shimon Whiteson},
-  title        = {The {StarCraft} Multi-Agent Challenge},
-  booktitle    = {Proceedings of the 18th International Conference on Autonomous Agents and MultiAgent Systems (AAMAS)},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1902.04043}
-}
-
-@inproceedings{foerster2017counterf,
-  author       = {Jakob Foerster and Gregory Farquhar and Triantafyllos Afouras and Nantas Nardelli and Shimon Whiteson},
-  title        = {Counterfactual Multi-Agent Policy Gradients},
-  booktitle    = {Proceedings of the 32nd AAAI Conference on Artificial Intelligence (AAAI)},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1705.08926}
-}
-
-@inproceedings{baker2019emergent,
-  author       = {Bowen Baker and Ingmar Kanitscheider and Todor Markov and Yi Wu and Glenn Powell and Bob McGrew and Igor Mordatch},
-  title        = {Emergent Tool Use From Multi-Agent Autocurricula},
-  booktitle    = {Proc. ICLR},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/1909.07528}
-}
-
 @misc{duan2016rl,
   author       = {Yan Duan and John Schulman and Xi Chen and Peter L. Bartlett and Ilya Sutskever and Pieter Abbeel},
   title        = {{RL}$^{2}$: Fast Reinforcement Learning via Slow Reinforcement Learning},
   howpublished = {arXiv:1611.02779},
   year         = {2016},
   url          = {https://arxiv.org/abs/1611.02779}
-}
-
-@inproceedings{finn2017model,
-  author       = {Chelsea Finn and Pieter Abbeel and Sergey Levine},
-  title        = {Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks},
-  booktitle    = {Proc. ICML},
-  volume       = {70},
-  year         = {2017},
-  url          = {https://arxiv.org/abs/1703.03400}
 }
 
 @inproceedings{vezhnevets2017feudal,
@@ -858,6 +268,47 @@
   url          = {https://arxiv.org/abs/1703.01161}
 }
 
+@inproceedings{finn2017model,
+  author       = {Chelsea Finn and Pieter Abbeel and Sergey Levine},
+  title        = {Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks},
+  booktitle    = {Proc. ICML},
+  volume       = {70},
+  year         = {2017},
+  url          = {https://arxiv.org/abs/1703.03400}
+}
+
+@inproceedings{lowe2017multi,
+  author       = {Ryan Lowe and Yi Wu and Aviv Tamar and Jean Harb and Pieter Abbeel and Igor Mordatch},
+  title        = {Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments},
+  booktitle    = {Proc. NeurIPS, vol. 30},
+  year         = {2017},
+  url          = {https://arxiv.org/abs/1706.02275}
+}
+
+@inproceedings{bacon2016option,
+  author       = {Pierre-Luc Bacon and Jean Harb and Doina Precup},
+  title        = {The Option-Critic Architecture},
+  booktitle    = {Proc. AAAI},
+  year         = {2017},
+  url          = {https://arxiv.org/abs/1609.05140}
+}
+
+@inproceedings{fujimoto2018addressing,
+  author       = {Fujimoto, Scott and van Hoof, Herke and Meger, David},
+  title        = {Addressing Function Approximation Error in Actor--Critic Methods},
+  booktitle    = {Proc. ICML},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1802.09477}
+}
+
+@inproceedings{foerster2017counterf,
+  author       = {Jakob Foerster and Gregory Farquhar and Triantafyllos Afouras and Nantas Nardelli and Shimon Whiteson},
+  title        = {Counterfactual Multi-Agent Policy Gradients},
+  booktitle    = {Proc. AAAI},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1705.08926}
+}
+
 @inproceedings{nachum2018data,
   author       = {Ofir Nachum and Shixiang Gu and Honglak Lee and Sergey Levine},
   title        = {Data-Efficient Hierarchical Reinforcement Learning},
@@ -866,125 +317,216 @@
   url          = {https://arxiv.org/abs/1805.08296}
 }
 
-@inproceedings{achiam2017constrai,
-  author       = {Joshua Achiam and David Held and Aviv Tamar and Pieter Abbeel},
-  title        = {Constrained Policy Optimization},
+@inproceedings{chua2018deep,
+  author       = {Chua, Kurtland and Calandra, Roberto and McAllister, Rowan and Levine, Sergey},
+  title        = {Deep Reinforcement Learning in a Handful of Trials Using Probabilistic Dynamics Models},
+  booktitle    = {Proc. NeurIPS, vol. 31},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1805.12114}
+}
+
+@inproceedings{horgan2018distributed,
+  author       = {Horgan, Dan and Quan, John and Budden, David and Barth-Maron, Gabriel and Hessel, Matteo and van Hasselt, Hado and Silver, David},
+  title        = {Distributed Prioritized Experience Replay},
+  booktitle    = {Proc. ICLR},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1803.00933}
+}
+
+@inproceedings{espeholt2018impala,
+  author       = {Espeholt, Lasse and Soyer, Hubert and Munos, R{\'e}mi and Simonyan, Karen and Mnih, Volodymyr and Ward, Tom and Doron, Yotam and Firoiu, Vlad and Harley, Tim and Dunning, Iain and Legg, Shane and Kavukcuoglu, Koray},
+  title        = {{IMPALA}: Scalable Distributed Deep-{RL} with Importance Weighted Actor-Learner Architectures},
   booktitle    = {Proc. ICML},
-  volume       = {70},
-  year         = {2017},
-  url          = {https://arxiv.org/abs/1705.10528}
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1802.01561}
 }
 
-@inproceedings{wei2019colight,
-  author       = {Hua Wei and Nan Xu and Huichu Zhang and Guanjie Zheng and Xinshi Zang and Chacha Chen and Weinan Zhang and Yanmin Zhu and Kai Xu and Zhenhui Li},
-  title        = {{CoLight}: Learning Network-level Cooperation for Traffic Signal Control},
-  booktitle    = {Proc. ACM CIKM},
+@inproceedings{rashid2018qmix,
+  author       = {Tabish Rashid and Mikayel Samvelyan and Christian Schroeder de Witt and Gregory Farquhar and Jakob Foerster and Shimon Whiteson},
+  title        = {{QMIX}: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning},
+  booktitle    = {Proc. ICML},
+  volume       = {80},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1803.11485}
+}
+
+@inproceedings{tan2018simreal,
+  author       = {Tan, Jie and Zhang, Tingnan and Coumans, Erwin and Iscen, Atil and Bai, Yunfei and Hafner, Danijar and Bohez, Steven and Vanhoucke, Vincent},
+  title        = {Sim-to-Real: Learning Agile Locomotion for Quadruped Robots},
+  booktitle    = {Proc. RSS},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1804.10332}
+}
+
+@inproceedings{haarnoja2018soft,
+  author       = {Haarnoja, Tuomas and Zhou, Aurick and Abbeel, Pieter and Levine, Sergey},
+  title        = {Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor},
+  booktitle    = {Proc. ICML},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1801.01290}
+}
+
+@inproceedings{sunehag2017value,
+  author       = {Peter Sunehag and Guy Lever and Audrunas Gruslys and Wojciech Marian Czarnecki and Vinicius Zambaldi and Max Jaderberg and Marc Lanctot and Nicolas Sonnerat and Joel Z. Leibo and Karl Tuyls and Thore Graepel},
+  title        = {Value-Decomposition Networks For Cooperative Multi-Agent Learning},
+  booktitle    = {Proc. AAMAS},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1706.05296}
+}
+
+@misc{ha2018world,
+  author       = {Ha, David and Schmidhuber, J{\"u}rgen},
+  title        = {World Models},
+  howpublished = {arXiv:1803.10122},
+  year         = {2018},
+  url          = {https://arxiv.org/abs/1803.10122}
+}
+
+@misc{wu2019behavior,
+  author       = {Yifan Wu and George Tucker and Ofir Nachum},
+  title        = {Behavior Regularized Offline Reinforcement Learning},
+  howpublished = {arXiv:1911.11361},
   year         = {2019},
-  url          = {https://arxiv.org/abs/1905.05717}
+  url          = {https://arxiv.org/abs/1911.11361}
 }
 
-@misc{liu2020finrl,
-  author       = {Xiao-Yang Liu and Hongyang Yang and Qian Chen and Runjia Zhang and Liuqing Yang and Bowen Xiao and Christina Dan Wang},
-  title        = {{FinRL}: A Deep Reinforcement Learning Library for Automated Stock Trading in Quantitative Finance},
-  howpublished = {arXiv:2011.09607},
+@misc{fujimoto2019benchmar,
+  author       = {Scott Fujimoto and Edoardo Conti and Mohammad Ghavamzadeh and Joelle Pineau},
+  title        = {Benchmarking Batch Deep Reinforcement Learning Algorithms},
+  howpublished = {arXiv:1910.01708},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1910.01708}
+}
+
+@misc{berner2019openaifive,
+  author       = {OpenAI and Berner, Christopher and Brockman, Greg and Chan, Brooke and Cheung, Vicki and D{\k{e}}biak, Przemys{\l}aw and Dennison, Christy and Farhi, David and Fischer, Quirin and Hashme, Shariq and Hesse, Chris and J{\'o}zefowicz, Rafal and Gray, Scott and Olsson, Catherine and Pachocki, Jakub and Petrov, Michael and Pinto, Henrique P. de Oliveira and Raiman, Jonathan and Salimans, Tim and Schlatter, Jeremy and Schneider, Jonas and Sidor, Szymon and Sutskever, Ilya and Tang, Jie and Wolski, Filip and Zhang, Susan},
+  title        = {{Dota 2} with Large Scale Deep Reinforcement Learning},
+  howpublished = {arXiv:1912.06680},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1912.06680}
+}
+
+@article{vinyals2019alphastar,
+  author       = {Vinyals, Oriol and Babuschkin, Igor and Czarnecki, Wojciech M. and Mathieu, Michael and Dudzik, Andrew and Chung, Junyoung and Choi, David H. and Powell, Richard and Ewalds, Timo and Georgiev, Petko and Oh, Junho and Horgan, Dan and Kroiss, Manuel and Danihelka, Ivo and Huang, Aja and Sifre, Laurent and Cai, Trevor and Agnew, John and Sulsky, Julian and Tiberi, James and Schrittwieser, Julian and Antonoglou, Ioannis and Silver, David and Kavukcuoglu, Koray},
+  title        = {Grandmaster Level in {StarCraft II} Using Multi-Agent Reinforcement Learning},
+  journal      = {Nature},
+  volume       = {575},
+  pages        = {350--354},
+  year         = {2019},
+  doi          = {10.1038/s41586-019-1724-z},
+  url          = {https://www.nature.com/articles/s41586-019-1724-z}
+}
+
+@article{hwangbo2019agile,
+  author       = {Hwangbo, Jemin and Lee, Joonho and Dosovitskiy, Alexey and Bellicoso, Dario and Tsounis, Vassilios and Koltun, Vladlen and Hutter, Marco},
+  title        = {Learning Agile and Dynamic Motor Skills for Legged Robots},
+  journal      = {Science Robotics},
+  volume       = {4},
+  number       = {26},
+  pages        = {eaau5872},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1901.08652}
+}
+
+@inproceedings{hafner2018learning,
+  author       = {Danijar Hafner and Timothy Lillicrap and Ian Fischer and Ruben Villegas and David Ha and Honglak Lee and James Davidson},
+  title        = {Learning Latent Dynamics for Planning from Pixels},
+  booktitle    = {Proc. ICML},
+  volume       = {97},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1811.04551}
+}
+
+@inproceedings{pathak2019learning,
+  author       = {Deepak Pathak and Chris Lu and Trevor Darrell and Phillip Isola and Alexei A. Efros},
+  title        = {Learning to Control Self-Assembling Morphologies: A Study of Generalization via Modularity},
+  booktitle    = {Proc. NeurIPS, vol. 32},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1902.05546}
+}
+
+@inproceedings{fujimoto2018off,
+  author       = {Scott Fujimoto and David Meger and Doina Precup},
+  title        = {Off-Policy Deep Reinforcement Learning without Exploration},
+  booktitle    = {Proc. ICML},
+  volume       = {97},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1812.02900}
+}
+
+@inproceedings{cobbe2019coinrun,
+  author       = {Cobbe, Karl and Klimov, Oleg and Hesse, Chris and Kim, Taehoon and Schulman, John},
+  title        = {Quantifying Generalization in Reinforcement Learning},
+  booktitle    = {Proc. ICML},
+  volume       = {97},
+  pages        = {1282--1289},
+  year         = {2019},
+  url          = {https://proceedings.mlr.press/v97/cobbe19a.html},
+  series       = {Proceedings of Machine Learning Research}
+}
+
+@misc{akkaya2019rubik,
+  author       = {OpenAI and Akkaya, Ilge and Andrychowicz, Marcin and Chociej, Maciek and Litwin, Mateusz and McGrew, Bob and Petron, Arthur and Paino, Alex and Plappert, Matthias and Powell, Glenn and Ribas, Raphael and Schneider, Jonas and Tezak, Nikolas and Tworek, Jerry and Welinder, Peter and Weng, Lilian and Yuan, Qiming and Zaremba, Wojciech and Zhang, Lei},
+  title        = {Solving {Rubik's Cube} with a Robot Hand},
+  howpublished = {arXiv:1910.07113},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1910.07113}
+}
+
+@inproceedings{samvelyan2019starcraf,
+  author       = {Mikayel Samvelyan and Tabish Rashid and Christian Schroeder de Witt and Gregory Farquhar and Nantas Nardelli and Tim G. J. Rudner and Chia-Man Hung and Philip H. S. Torr and Jakob Foerster and Shimon Whiteson},
+  title        = {The {StarCraft} Multi-Agent Challenge},
+  booktitle    = {Proc. AAMAS},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1902.04043}
+}
+
+@inproceedings{janner2019when,
+  author       = {Michael Janner and Justin Fu and Marvin Zhang and Sergey Levine},
+  title        = {When to Trust Your Model: Model-Based Policy Optimization},
+  booktitle    = {Proc. NeurIPS, vol. 32},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1906.08253}
+}
+
+@misc{nair2020awac,
+  author       = {Ashvin Nair and Abhishek Gupta and Murtaza Dalal and Sergey Levine},
+  title        = {{AWAC}: Accelerating Online Reinforcement Learning with Offline Datasets},
+  howpublished = {arXiv:2006.09359},
   year         = {2020},
-  url          = {https://arxiv.org/abs/2011.09607}
+  url          = {https://arxiv.org/abs/2006.09359}
 }
 
-@inproceedings{zelikman2022star,
-  author       = {Eric Zelikman and Yuhuai Wu and Jesse Mu and Noah D. Goodman},
-  title        = {{STaR}: Bootstrapping Reasoning With Reasoning},
-  booktitle    = {Proc. NeurIPS, vol. 35},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2203.14465}
+@inproceedings{kumar2020conservative,
+  author       = {Kumar, Aviral and Zhou, Aurick and Tucker, George and Levine, Sergey},
+  title        = {Conservative {Q-Learning} for Offline Reinforcement Learning},
+  booktitle    = {Proc. NeurIPS, vol. 33},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2006.04779}
 }
 
-@inproceedings{wang2022self,
-  author       = {Xuezhi Wang and Jason Wei and Dale Schuurmans and Quoc Le and Ed Chi and Sharan Narang and Aakanksha Chowdhery and Denny Zhou},
-  title        = {Self-Consistency Improves Chain of Thought Reasoning in Language Models},
+@misc{fu2020d4rl,
+  author       = {Fu, Justin and Kumar, Aviral and Nachum, Ofir and Tucker, George and Levine, Sergey},
+  title        = {{D4RL}: Datasets for Deep Data-Driven Reinforcement Learning},
+  howpublished = {arXiv:2004.07219},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2004.07219}
+}
+
+@inproceedings{hafner2020dream,
+  author       = {Hafner, Danijar and Lillicrap, Timothy and Ba, Jimmy and Norouzi, Mohammad},
+  title        = {Dream to Control: Learning Behaviors by Latent Imagination},
   booktitle    = {Proc. ICLR},
-  year         = {2023},
-  url          = {https://arxiv.org/abs/2203.11171}
+  year         = {2020},
+  url          = {https://arxiv.org/abs/1912.01603}
 }
 
-@inproceedings{wang2023math,
-  author       = {Peiyi Wang and Lei Li and Zhihong Shao and R. X. Xu and Damai Dai and Yifei Li and Deli Chen and Y. Wu and Zhifang Sui},
-  title        = {Math-Shepherd: Verify and Reinforce {LLMs} Step-by-step without Human Annotations},
-  booktitle    = {Proc. ACL},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2312.08935}
-}
-
-@misc{lambert2024tulu,
-  author       = {Nathan Lambert and Jacob Morrison and Valentina Pyatkin and Shengyi Huang and Hamish Ivison and Faeze Brahman and Lester James V. Miranda and Alisa Liu and Nouha Dziri and Shane Lyu and Yuling Gu and Saumya Malik and others},
-  title        = {{Tulu 3}: Pushing Frontiers in Open Language Model Post-Training},
-  howpublished = {arXiv:2411.15124},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2411.15124}
-}
-
-@misc{team2025kimi,
-  author       = {{Kimi Team} and Angang Du and Bofei Gao and Bowei Xing and Changjiu Jiang and Cheng Chen and Cheng Li and Chenjun Xiao and Chenzhuang Du and Chonghua Liao and Chuning Tang and Congcong Wang and others},
-  title        = {{Kimi} k1.5: Scaling Reinforcement Learning with {LLMs}},
-  howpublished = {arXiv:2501.12599},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2501.12599}
-}
-
-@inproceedings{yao2022react,
-  author       = {Shunyu Yao and Jeffrey Zhao and Dian Yu and Nan Du and Izhak Shafran and Karthik Narasimhan and Yuan Cao},
-  title        = {{ReAct}: Synergizing Reasoning and Acting in Language Models},
+@inproceedings{baker2019emergent,
+  author       = {Bowen Baker and Ingmar Kanitscheider and Todor Markov and Yi Wu and Glenn Powell and Bob McGrew and Igor Mordatch},
+  title        = {Emergent Tool Use From Multi-Agent Autocurricula},
   booktitle    = {Proc. ICLR},
-  year         = {2023},
-  url          = {https://arxiv.org/abs/2210.03629}
-}
-
-@inproceedings{schick2023toolform,
-  author       = {Timo Schick and Jane Dwivedi-Yu and Roberto Dess{\`\i} and Roberta Raileanu and Maria Lomeli and Luke Zettlemoyer and Nicola Cancedda and Thomas Scialom},
-  title        = {{Toolformer}: Language Models Can Teach Themselves to Use Tools},
-  booktitle    = {Proc. NeurIPS, vol. 36},
-  year         = {2023},
-  url          = {https://arxiv.org/abs/2302.04761}
-}
-
-@inproceedings{zhou2023webarena,
-  author       = {Shuyan Zhou and Frank F. Xu and Hao Zhu and Xuhui Zhou and Robert Lo and Abishek Sridhar and Xianyi Cheng and Tianyue Ou and Yonatan Bisk and Daniel Fried and Uri Alon and Graham Neubig},
-  title        = {{WebArena}: A Realistic Web Environment for Building Autonomous Agents},
-  booktitle    = {Proc. ICLR},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2307.13854}
-}
-
-@inproceedings{jimenez2023swe,
-  author       = {Carlos E. Jimenez and John Yang and Alexander Wettig and Shunyu Yao and Kexin Pei and Ofir Press and Karthik Narasimhan},
-  title        = {{SWE-bench}: Can Language Models Resolve Real-World {GitHub} Issues?},
-  booktitle    = {Proc. ICLR},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2310.06770}
-}
-
-@inproceedings{xie2024osworld,
-  author       = {Tianbao Xie and Danyang Zhang and Jixuan Chen and Xiaochuan Li and Siheng Zhao and Ruisheng Cao and Toh Jing Hua and Zhoujun Cheng and Dongchan Shin and Fangyu Lei and Yitao Liu and Yiheng Xu and others},
-  title        = {{OSWorld}: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments},
-  booktitle    = {Proc. NeurIPS, vol. 37},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2404.07972}
-}
-
-@inproceedings{liu2023agentben,
-  author       = {Xiao Liu and Hao Yu and Hanchen Zhang and Yifan Xu and Xuanyu Lei and Hanyu Lai and Yu Gu and Hangliang Ding and Kaiwen Men and Kejuan Yang and Shudan Zhang and Xiang Deng and others},
-  title        = {{AgentBench}: Evaluating {LLMs} as Agents},
-  booktitle    = {Proc. ICLR},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2308.03688}
-}
-
-@inproceedings{andrychowicz2020what,
-  author       = {Marcin Andrychowicz and Anton Raichuk and Piotr Sta{\'n}czyk and Manu Orsini and Sertan Girgin and Raphael Marinier and L{\'e}onard Hussenot and Matthieu Geist and Olivier Pietquin and Marcin Michalski and Sylvain Gelly and Olivier Bachem},
-  title        = {What Matters In On-Policy Reinforcement Learning? A Large-Scale Empirical Study},
-  booktitle    = {Proc. ICLR},
-  year         = {2021},
-  url          = {https://arxiv.org/abs/2006.05990}
+  year         = {2020},
+  url          = {https://arxiv.org/abs/1909.07528}
 }
 
 @inproceedings{engstrom2020implemen,
@@ -995,6 +537,116 @@
   url          = {https://arxiv.org/abs/2005.12729}
 }
 
+@article{schrittwieser2020mastering,
+  author       = {Schrittwieser, Julian and Antonoglou, Ioannis and Hubert, Thomas and Simonyan, Karen and Sifre, Laurent and Schmitt, Simon and Guez, Arthur and Lockhart, Edward and Hassabis, Demis and Graepel, Thore and Lillicrap, Timothy and Silver, David},
+  title        = {Mastering {Atari}, {Go}, Chess and {Shogi} by Planning with a Learned Model},
+  journal      = {Nature},
+  volume       = {588},
+  pages        = {604--609},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/1911.08265}
+}
+
+@inproceedings{ye2020mastering,
+  author       = {Ye, Deheng and Liu, Zhao and Sun, Mingfei and Shi, Bei and Zhao, Peilin and Wu, Hao and Yu, Hongsheng and Yang, Shaojie and Wu, Xipeng and Guo, Qingwei and Chen, Qiaobo and Yin, Yinyuting and Zhang, Hao and Shi, Tengfei and Wang, Liang and Fu, Qiang and Yang, Wei and Huang, Lanxiao},
+  title        = {Mastering Complex Control in {MOBA} Games with Deep Reinforcement Learning},
+  booktitle    = {Proc. AAAI},
+  pages        = {6672--6679},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/1912.09729}
+}
+
+@inproceedings{yu2020mopo,
+  author       = {Tianhe Yu and Garrett Thomas and Lantao Yu and Stefano Ermon and James Zou and Sergey Levine and Chelsea Finn and Tengyu Ma},
+  title        = {{MOPO}: Model-based Offline Policy Optimization},
+  booktitle    = {Proc. NeurIPS, vol. 33},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2005.13239}
+}
+
+@inproceedings{kidambi2020morel,
+  author       = {Rahul Kidambi and Aravind Rajeswaran and Praneeth Netrapalli and Thorsten Joachims},
+  title        = {{MOReL}: Model-Based Offline Reinforcement Learning},
+  booktitle    = {Proc. NeurIPS, vol. 33},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2005.05951}
+}
+
+@inproceedings{petrenko2020sample,
+  author       = {Aleksei Petrenko and Zhehui Huang and Tushar Kumar and Gaurav Sukhatme and Vladlen Koltun},
+  title        = {Sample Factory: Egocentric {3D} Control from Pixels at 100000 {FPS} with Asynchronous Reinforcement Learning},
+  booktitle    = {Proc. ICML},
+  volume       = {119},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2006.11751}
+}
+
+@inproceedings{ye2020towards,
+  author       = {Ye, Deheng and Chen, Guibin and Zhang, Wen and Chen, Sheng and Yuan, Bo and Liu, Bo and Chen, Jia and Liu, Zhao and Qiu, Fuhao and Yu, Hongsheng and Yin, Yinyuting and Shi, Bei and Wang, Liang and Shi, Tengfei and Fu, Qiang and Yang, Wei and Huang, Lanxiao and Liu, Wei},
+  title        = {Towards Playing Full {MOBA} Games with Deep Reinforcement Learning},
+  booktitle    = {Proc. NeurIPS, vol. 33},
+  pages        = {621--632},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2011.12692}
+}
+
+@inproceedings{fujimoto2021minimalist,
+  author       = {Fujimoto, Scott and Gu, Shixiang Shane},
+  title        = {A Minimalist Approach to Offline Reinforcement Learning},
+  booktitle    = {Proc. NeurIPS, vol. 34},
+  pages        = {20132--20145},
+  year         = {2021},
+  url          = {https://arxiv.org/abs/2106.06860}
+}
+
+@inproceedings{chen2021decision,
+  author       = {Chen, Lili and Lu, Kevin and Rajeswaran, Aravind and Lee, Kimin and Grover, Aditya and Laskin, Michael and Abbeel, Pieter and Srinivas, Aravind and Mordatch, Igor},
+  title        = {Decision Transformer: Reinforcement Learning via Sequence Modeling},
+  booktitle    = {Proc. NeurIPS, vol. 34},
+  year         = {2021},
+  url          = {https://arxiv.org/abs/2106.01345}
+}
+
+@inproceedings{garg2021iq,
+  author       = {Divyansh Garg and Shuvam Chakraborty and Chris Cundy and Jiaming Song and Matthieu Geist and Stefano Ermon},
+  title        = {IQ-Learn: Inverse soft-Q Learning for Imitation},
+  booktitle    = {Proc. NeurIPS, vol. 34},
+  year         = {2021},
+  url          = {https://arxiv.org/abs/2106.12142}
+}
+
+@inproceedings{makoviychuk2021isaac,
+  author       = {Viktor Makoviychuk and Lukasz Wawrzyniak and Yunrong Guo and Michelle Lu and Kier Storey and Miles Macklin and David Hoeller and Nikita Rudin and Arthur Allshire and Ankur Handa and Gavriel State},
+  title        = {Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning},
+  booktitle    = {Proc. NeurIPS Datasets \& Benchmarks},
+  year         = {2021},
+  url          = {https://arxiv.org/abs/2108.10470}
+}
+
+@inproceedings{ye2021masterin,
+  author       = {Weirui Ye and Shaohuai Liu and Thanard Kurutach and Pieter Abbeel and Yang Gao},
+  title        = {Mastering {Atari} Games with Limited Data},
+  booktitle    = {Proc. NeurIPS, vol. 34},
+  year         = {2021},
+  url          = {https://arxiv.org/abs/2111.00210}
+}
+
+@inproceedings{hafner2020masterin,
+  author       = {Danijar Hafner and Timothy Lillicrap and Mohammad Norouzi and Jimmy Ba},
+  title        = {Mastering {Atari} with Discrete World Models},
+  booktitle    = {Proc. ICLR},
+  year         = {2021},
+  url          = {https://arxiv.org/abs/2010.02193}
+}
+
+@inproceedings{janner2021offline,
+  author       = {Michael Janner and Qiyang Li and Sergey Levine},
+  title        = {Offline Reinforcement Learning as One Big Sequence Modeling Problem},
+  booktitle    = {Proc. NeurIPS, vol. 34},
+  year         = {2021},
+  url          = {https://arxiv.org/abs/2106.02039}
+}
+
 @inproceedings{cobbe2020phasic,
   author       = {Karl Cobbe and Jacob Hilton and Oleg Klimov and John Schulman},
   title        = {Phasic Policy Gradient},
@@ -1002,6 +654,197 @@
   volume       = {139},
   year         = {2021},
   url          = {https://arxiv.org/abs/2009.04416}
+}
+
+@inproceedings{andrychowicz2020what,
+  author       = {Marcin Andrychowicz and Anton Raichuk and Piotr Sta{\'n}czyk and Manu Orsini and Sertan Girgin and Raphael Marinier and L{\'e}onard Hussenot and Matthieu Geist and Olivier Pietquin and Marcin Michalski and Sylvain Gelly and Olivier Bachem},
+  title        = {What Matters In On-Policy Reinforcement Learning? A Large-Scale Empirical Study},
+  booktitle    = {Proc. ICLR},
+  year         = {2021},
+  url          = {https://arxiv.org/abs/2006.05990}
+}
+
+@article{reed2022generali,
+  author       = {Scott Reed and Konrad Zolna and Emilio Parisotto and Sergio Gomez Colmenarejo and Alexander Novikov and Gabriel Barth-Maron and Mai Gimenez and Yury Sulsky and Jackie Kay and Jost Tobias Springenberg and Tom Eccles and Jake Bruce and others},
+  title        = {A Generalist Agent},
+  journal      = {Trans. Mach. Learn. Res.},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2205.06175}
+}
+
+@article{huang2021cleanrl,
+  author       = {Shengyi Huang and Rousslan Fernand Julien Dossa and Chang Ye and Jeff Braga},
+  title        = {{CleanRL}: High-quality Single-file Implementations of Deep Reinforcement Learning Algorithms},
+  journal      = {J. Mach. Learn. Res.},
+  volume       = {23},
+  number       = {274},
+  pages        = {1--18},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2111.08819}
+}
+
+@article{meta2022human,
+  author       = {{Meta Fundamental AI Research Diplomacy Team (FAIR)} and Anton Bakhtin and Noam Brown and Emily Dinan and Gabriele Farina and Colin Flaherty and Daniel Fried and Andrew Goff and Jonathan Gray and Hengyuan Hu and others},
+  title        = {Human-level play in the game of Diplomacy by combining language models with strategic reasoning},
+  journal      = {Science},
+  volume       = {378},
+  number       = {6624},
+  pages        = {1067--1074},
+  year         = {2022},
+  doi          = {10.1126/science.ade9097}
+}
+
+@inproceedings{lin2022juewumc,
+  author       = {Lin, Zichuan and Li, Junyou and Shi, Jianing and Ye, Deheng and Fu, Qiang and Yang, Wei},
+  title        = {{JueWu-MC}: Playing {Minecraft} with Sample-Efficient Hierarchical Reinforcement Learning},
+  booktitle    = {Proc. IJCAI},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2112.04907}
+}
+
+@inproceedings{kostrikov2022offline,
+  author       = {Kostrikov, Ilya and Nair, Ashvin and Levine, Sergey},
+  title        = {Offline Reinforcement Learning with Implicit {Q-Learning}},
+  booktitle    = {Proc. ICLR},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2110.06169}
+}
+
+@inproceedings{yu2021surprisi,
+  author       = {Chao Yu and Akash Velu and Eugene Vinitsky and Jiaxuan Gao and Yu Wang and Alexandre Bayen and Yi Wu},
+  title        = {The Surprising Effectiveness of {PPO} in Cooperative, Multi-Agent Games},
+  booktitle    = {Proc. NeurIPS, vol. 35},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2103.01955}
+}
+
+@misc{chen2022transdre,
+  author       = {Chang Chen and Yi-Fu Wu and Jaesik Yoon and Sungjin Ahn},
+  title        = {{TransDreamer}: Reinforcement Learning with Transformer World Models},
+  howpublished = {arXiv:2202.09481},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2202.09481}
+}
+
+@inproceedings{bakhtin2022masterin,
+  author       = {Anton Bakhtin and David J Wu and Adam Lerer and Jonathan Gray and Athul Paul Jacob and Gabriele Farina and Alexander H Miller and Noam Brown},
+  title        = {Mastering the Game of No-Press Diplomacy via Human-Regularized Reinforcement Learning and Planning},
+  booktitle    = {Proc. ICLR},
+  year         = {2023},
+  url          = {https://arxiv.org/abs/2210.05492}
+}
+
+@inproceedings{alonso2024diffusio,
+  author       = {Eloi Alonso and Adam Jelley and Vincent Micheli and Anssi Kanervisto and Amos Storkey and Tim Pearce and Fran{\c{c}}ois Fleuret},
+  title        = {Diffusion for World Modeling: Visual Details Matter in {Atari}},
+  booktitle    = {Proc. NeurIPS, vol. 37},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2405.12399}
+}
+
+@inproceedings{hansen2023td,
+  author       = {Nicklas Hansen and Hao Su and Xiaolong Wang},
+  title        = {{TD-MPC2}: Scalable, Robust World Models for Continuous Control},
+  booktitle    = {Proc. ICLR},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2310.16828}
+}
+
+@article{hafner2025mastering,
+  author       = {Hafner, Danijar and Pasukonis, Jurgis and Ba, Jimmy and Lillicrap, Timothy},
+  title        = {Mastering Diverse Control Tasks through World Models},
+  journal      = {Nature},
+  volume       = {640},
+  pages        = {647--653},
+  year         = {2025},
+  doi          = {10.1038/s41586-025-08744-2},
+  url          = {https://www.nature.com/articles/s41586-025-08744-2}
+}
+
+%% ---------------------------------------------------------------------
+%% Era III (2020--2023): Preference Post-Training (RLHF & Direct Alignment)
+%% ---------------------------------------------------------------------
+
+@inproceedings{christiano2017deep,
+  author       = {Christiano, Paul F. and Leike, Jan and Brown, Tom B. and Martic, Miljan and Legg, Shane and Amodei, Dario},
+  title        = {Deep Reinforcement Learning from Human Preferences},
+  booktitle    = {Proc. NeurIPS, vol. 30},
+  year         = {2017},
+  url          = {https://arxiv.org/abs/1706.03741}
+}
+
+@misc{ziegler2019fine,
+  author       = {Ziegler, Daniel M. and Stiennon, Nisan and Wu, Jeff and Brown, Tom B. and Radford, Alec and Amodei, Dario and Christiano, Paul and Irving, Geoffrey},
+  title        = {Fine-Tuning Language Models from Human Preferences},
+  howpublished = {arXiv:1909.08593},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1909.08593}
+}
+
+@inproceedings{stiennon2020learning,
+  author       = {Stiennon, Nisan and Ouyang, Long and Wu, Jeff and Ziegler, Daniel M. and Lowe, Ryan and Voss, Chelsea and Radford, Alec and Amodei, Dario and Christiano, Paul},
+  title        = {Learning to Summarize from Human Feedback},
+  booktitle    = {Proc. NeurIPS, vol. 33},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2009.01325}
+}
+
+@misc{nakano2021webgpt,
+  author       = {Nakano, Reiichiro and Hilton, Jacob and Balaji, Suchir and Wu, Jeff and Ouyang, Long and Kim, Christina and Hesse, Christopher and Jain, Shantanu and Kosaraju, Vineet and Saunders, William and others},
+  title        = {{WebGPT}: Browser-Assisted Question-Answering with Human Feedback},
+  howpublished = {arXiv:2112.09332},
+  year         = {2021},
+  url          = {https://arxiv.org/abs/2112.09332}
+}
+
+@misc{bai2022constitutional,
+  author       = {Bai, Yuntao and Kadavath, Saurav and Kundu, Sandipan and Askell, Amanda and Kernion, Jackson and Jones, Andy and Chen, Anna and Goldie, Anna and Mirhoseini, Azalia and McKinnon, Cameron and others},
+  title        = {Constitutional {AI}: Harmlessness from {AI} Feedback},
+  howpublished = {arXiv:2212.08073},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2212.08073}
+}
+
+@inproceedings{skalse2022defining,
+  author       = {Skalse, Joar and Howe, Nikolaus H. R. and Krasheninnikov, Dmitrii and Krueger, David},
+  title        = {Defining and Characterizing Reward Hacking},
+  booktitle    = {Proc. NeurIPS, vol. 35},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2209.13085}
+}
+
+@misc{bai2022helpful,
+  author       = {Bai, Yuntao and Jones, Andy and Ndousse, Kamal and Askell, Amanda and Chen, Anna and DasSarma, Nova and Drain, Dawn and Fort, Stanislav and Ganguli, Deep and Henighan, Tom and Joseph, Nicholas and Kadavath, Saurav and Kernion, Jackson and Conerly, Tom and El-Showk, Sheer and Elhage, Nelson and Hatfield-Dodds, Zac and Hernandez, Danny and Hume, Tristan and Johnston, Scott and Kravec, Shauna and Lovitt, Liane and Nanda, Neel and Olsson, Catherine and Amodei, Dario and Brown, Tom and Clark, Jack and McCandlish, Sam and Olah, Chris and Mann, Ben and Kaplan, Jared},
+  title        = {Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback},
+  howpublished = {arXiv:2204.05862},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2204.05862}
+}
+
+@inproceedings{ouyang2022training,
+  author       = {Ouyang, Long and Wu, Jeff and Jiang, Xu and Almeida, Diogo and Wainwright, Carroll L. and Mishkin, Pamela and Zhang, Chong and Agarwal, Sandhini and Slama, Katarina and Ray, Alex and Schulman, John and Hilton, Jacob and Kelton, Fraser and Miller, Luke and Simens, Maddie and Askell, Amanda and Welinder, Peter and Christiano, Paul and Leike, Jan and Lowe, Ryan},
+  title        = {Training Language Models to Follow Instructions with Human Feedback},
+  booktitle    = {Proc. NeurIPS, vol. 35},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2203.02155}
+}
+
+@inproceedings{rafailov2023direct,
+  author       = {Rafailov, Rafael and Sharma, Archit and Mitchell, Eric and Ermon, Stefano and Manning, Christopher D. and Finn, Chelsea},
+  title        = {Direct Preference Optimization: Your Language Model is Secretly a Reward Model},
+  booktitle    = {Proc. NeurIPS, vol. 36},
+  year         = {2023},
+  url          = {https://arxiv.org/abs/2305.18290}
+}
+
+@inproceedings{gao2022scaling,
+  author       = {Gao, Leo and Schulman, John and Hilton, Jacob},
+  title        = {Scaling Laws for Reward Model Overoptimization},
+  booktitle    = {Proc. ICML},
+  volume       = {202},
+  pages        = {10835--10866},
+  year         = {2023},
+  url          = {https://arxiv.org/abs/2210.10760}
 }
 
 @inproceedings{xu2024dpo,
@@ -1014,38 +857,31 @@
   url          = {https://arxiv.org/abs/2404.10719}
 }
 
-@inproceedings{fujimoto2018off,
-  author       = {Scott Fujimoto and David Meger and Doina Precup},
-  title        = {Off-Policy Deep Reinforcement Learning without Exploration},
+@inproceedings{lee2023rlaif,
+  author       = {Lee, Harrison and Phatale, Samrat and Mansoor, Hassan and Mesnard, Thomas and Ferret, Johan and Lu, Kellie and Bishop, Colton and Hall, Ethan and Carbune, Victor and Rastogi, Abhinav and Prakash, Sushant},
+  title        = {{RLAIF} vs.\ {RLHF}: Scaling Reinforcement Learning from Human Feedback with {AI} Feedback},
   booktitle    = {Proc. ICML},
-  volume       = {97},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1812.02900}
+  pages        = {26874--26901},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2309.00267}
 }
 
-@inproceedings{ye2021masterin,
-  author       = {Weirui Ye and Shaohuai Liu and Thanard Kurutach and Pieter Abbeel and Yang Gao},
-  title        = {Mastering {Atari} Games with Limited Data},
-  booktitle    = {Proc. NeurIPS, vol. 34},
-  year         = {2021},
-  url          = {https://arxiv.org/abs/2111.00210}
-}
-
-@inproceedings{hafner2018learning,
-  author       = {Danijar Hafner and Timothy Lillicrap and Ian Fischer and Ruben Villegas and David Ha and Honglak Lee and James Davidson},
-  title        = {Learning Latent Dynamics for Planning from Pixels},
+@inproceedings{yuan2024self,
+  author       = {Weizhe Yuan and Richard Yuanzhe Pang and Kyunghyun Cho and Xian Li and Sainbayar Sukhbaatar and Jing Xu and Jason Weston},
+  title        = {Self-Rewarding Language Models},
   booktitle    = {Proc. ICML},
-  volume       = {97},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1811.04551}
+  volume       = {235},
+  pages        = {57905--57923},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2401.10020}
 }
 
-@inproceedings{makoviychuk2021isaac,
-  author       = {Viktor Makoviychuk and Lukasz Wawrzyniak and Yunrong Guo and Michelle Lu and Kier Storey and Miles Macklin and David Hoeller and Nikita Rudin and Arthur Allshire and Ankur Handa and Gavriel State},
-  title        = {Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning},
-  booktitle    = {Proc. NeurIPS Datasets \& Benchmarks},
-  year         = {2021},
-  url          = {https://arxiv.org/abs/2108.10470}
+@misc{lambert2024tulu,
+  author       = {Nathan Lambert and Jacob Morrison and Valentina Pyatkin and Shengyi Huang and Hamish Ivison and Faeze Brahman and Lester James V. Miranda and Alisa Liu and Nouha Dziri and Shane Lyu and Yuling Gu and Saumya Malik and others},
+  title        = {{Tulu 3}: Pushing Frontiers in Open Language Model Post-Training},
+  howpublished = {arXiv:2411.15124},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2411.15124}
 }
 
 @misc{tang2024understa,
@@ -1054,6 +890,268 @@
   howpublished = {arXiv:2405.08448},
   year         = {2024},
   url          = {https://arxiv.org/abs/2405.08448}
+}
+
+%% ---------------------------------------------------------------------
+%% Era IV (2023--Present): Verifiable-Reward RL for Reasoning & Interactive Agents
+%% ---------------------------------------------------------------------
+
+@misc{uesato2022solving,
+  author       = {Uesato, Jonathan and Kushman, Nate and Kumar, Ramana and Song, Francis and Siegel, Noah and Wang, Lisa and Creswell, Antonia and Irving, Geoffrey and Higgins, Irina},
+  title        = {Solving Math Word Problems with Process- and Outcome-Based Feedback},
+  howpublished = {arXiv:2211.14275},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2211.14275}
+}
+
+@inproceedings{zelikman2022star,
+  author       = {Eric Zelikman and Yuhuai Wu and Jesse Mu and Noah D. Goodman},
+  title        = {{STaR}: Bootstrapping Reasoning With Reasoning},
+  booktitle    = {Proc. NeurIPS, vol. 35},
+  year         = {2022},
+  url          = {https://arxiv.org/abs/2203.14465}
+}
+
+@inproceedings{yao2022react,
+  author       = {Shunyu Yao and Jeffrey Zhao and Dian Yu and Nan Du and Izhak Shafran and Karthik Narasimhan and Yuan Cao},
+  title        = {{ReAct}: Synergizing Reasoning and Acting in Language Models},
+  booktitle    = {Proc. ICLR},
+  year         = {2023},
+  url          = {https://arxiv.org/abs/2210.03629}
+}
+
+@article{liu2023rltf,
+  author       = {Liu, Jiate and Zhu, Yiqin and Xiao, Kaiwen and Fu, Qiang and Han, Xiao and Yang, Wei and Ye, Deheng},
+  title        = {{RLTF}: Reinforcement Learning from Unit Test Feedback},
+  journal      = {Trans. Mach. Learn. Res.},
+  year         = {2023},
+  url          = {https://arxiv.org/abs/2307.04349}
+}
+
+@inproceedings{wang2022self,
+  author       = {Xuezhi Wang and Jason Wei and Dale Schuurmans and Quoc Le and Ed Chi and Sharan Narang and Aakanksha Chowdhery and Denny Zhou},
+  title        = {Self-Consistency Improves Chain of Thought Reasoning in Language Models},
+  booktitle    = {Proc. ICLR},
+  year         = {2023},
+  url          = {https://arxiv.org/abs/2203.11171}
+}
+
+@inproceedings{schick2023toolform,
+  author       = {Timo Schick and Jane Dwivedi-Yu and Roberto Dess{\`\i} and Roberta Raileanu and Maria Lomeli and Luke Zettlemoyer and Nicola Cancedda and Thomas Scialom},
+  title        = {{Toolformer}: Language Models Can Teach Themselves to Use Tools},
+  booktitle    = {Proc. NeurIPS, vol. 36},
+  year         = {2023},
+  url          = {https://arxiv.org/abs/2302.04761}
+}
+
+@inproceedings{liu2023agentben,
+  author       = {Xiao Liu and Hao Yu and Hanchen Zhang and Yifan Xu and Xuanyu Lei and Hanyu Lai and Yu Gu and Hangliang Ding and Kaiwen Men and Kejuan Yang and Shudan Zhang and Xiang Deng and others},
+  title        = {{AgentBench}: Evaluating {LLMs} as Agents},
+  booktitle    = {Proc. ICLR},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2308.03688}
+}
+
+@misc{shao2024deepseekmath,
+  author       = {Shao, Zhihong and Wang, Peiyi and Zhu, Qihao and Xu, Runxin and Song, Junxiao and Bi, Xiao and Zhang, Haowei and Zhang, Mingchuan and Li, Y. K. and Wu, Y. and Guo, Daya},
+  title        = {{DeepSeekMath}: Pushing the Limits of Mathematical Reasoning in Open Language Models},
+  howpublished = {arXiv:2402.03300},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2402.03300}
+}
+
+@inproceedings{bruce2024genie,
+  author       = {Bruce, Jake and Dennis, Michael and Edwards, Ashley and Parker-Holder, Jack and Shi, Yuge and Hughes, Edward and Lai, Matthew and Mavalankar, Aditi and Steigerwald, Richie and Apps, Chris and Aytar, Yusuf and Bechtle, Sarah and Behbahani, Feryal and Chan, Stephanie and Heess, Nicolas and Gonzalez, Lucy and Osindero, Simon and Ozair, Sherjil and Reed, Scott and Zhang, Jingwei},
+  title        = {{Genie}: Generative Interactive Environments},
+  booktitle    = {Proc. ICML},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2402.15391}
+}
+
+@misc{openai2024learning,
+  author       = {{OpenAI}},
+  title        = {Learning to Reason with {LLMs}},
+  howpublished = {OpenAI release announcement},
+  year         = {2024},
+  url          = {https://openai.com/index/learning-to-reason-with-llms/}
+}
+
+@inproceedings{lightman2023lets,
+  author       = {Lightman, Hunter and Kosaraju, Vineet and Burda, Yura and Edwards, Harri and Baker, Bowen and Lee, Teddy and Leike, Jan and Schulman, John and Sutskever, Ilya and Cobbe, Karl},
+  title        = {Let's Verify Step by Step},
+  booktitle    = {Proc. ICLR},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2305.20050}
+}
+
+@inproceedings{wang2023math,
+  author       = {Peiyi Wang and Lei Li and Zhihong Shao and R. X. Xu and Damai Dai and Yifei Li and Deli Chen and Y. Wu and Zhifang Sui},
+  title        = {Math-Shepherd: Verify and Reinforce {LLMs} Step-by-step without Human Annotations},
+  booktitle    = {Proc. ACL},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2312.08935}
+}
+
+@article{li2024more,
+  author       = {Li, Junyou and Zhang, Qin and Yu, Yangbin and Fu, Qiang and Ye, Deheng},
+  title        = {More Agents Is All You Need},
+  journal      = {Trans. Mach. Learn. Res.},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2402.05120}
+}
+
+@inproceedings{xie2024osworld,
+  author       = {Tianbao Xie and Danyang Zhang and Jixuan Chen and Xiaochuan Li and Siheng Zhao and Ruisheng Cao and Toh Jing Hua and Zhoujun Cheng and Dongchan Shin and Fangyu Lei and Yitao Liu and Yiheng Xu and others},
+  title        = {{OSWorld}: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments},
+  booktitle    = {Proc. NeurIPS, vol. 37},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2404.07972}
+}
+
+@inproceedings{jimenez2023swe,
+  author       = {Carlos E. Jimenez and John Yang and Alexander Wettig and Shunyu Yao and Kexin Pei and Ofir Press and Karthik Narasimhan},
+  title        = {{SWE-bench}: Can Language Models Resolve Real-World {GitHub} Issues?},
+  booktitle    = {Proc. ICLR},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2310.06770}
+}
+
+@inproceedings{zhou2023webarena,
+  author       = {Shuyan Zhou and Frank F. Xu and Hao Zhu and Xuhui Zhou and Robert Lo and Abishek Sridhar and Xianyi Cheng and Tianyue Ou and Yonatan Bisk and Daniel Fried and Uri Alon and Graham Neubig},
+  title        = {{WebArena}: A Realistic Web Environment for Building Autonomous Agents},
+  booktitle    = {Proc. ICLR},
+  year         = {2024},
+  url          = {https://arxiv.org/abs/2307.13854}
+}
+
+@misc{zhao2025absolute,
+  author       = {Andrew Zhao and Yiran Wu and Yang Yue and Tong Wu and Quentin Xu and Matthieu Lin and Shenzhi Wang and Qingyun Wu and Zilong Zheng and Gao Huang},
+  title        = {Absolute Zero: Reinforced Self-play Reasoning with Zero Data},
+  howpublished = {arXiv:2505.03335},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2505.03335}
+}
+
+@misc{yu2025dapo,
+  author       = {Yu, Qiying and Zhang, Zheng and Zhu, Ruofei and Yuan, Yufeng and Zuo, Xiaochen and Yue, Yu and Dai, Weinan and Fan, Tiantian and others},
+  title        = {{DAPO}: An Open-Source {LLM} Reinforcement Learning System at Scale},
+  howpublished = {arXiv:2503.14476},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2503.14476}
+}
+
+@article{deepseekai2025deepseekr1,
+  author       = {{DeepSeek-AI} and Guo, Daya and Yang, Dejian and Zhang, Haowei and Song, Junxiao and Wang, Peiyi and Zhu, Qihao and Xu, Runxin and Zhang, Ruoyu and Ma, Shirong and Bi, Xiao and others},
+  title        = {{DeepSeek-R1} Incentivizes Reasoning in {LLMs} through Reinforcement Learning},
+  journal      = {Nature},
+  volume       = {645},
+  pages        = {633--638},
+  year         = {2025},
+  doi          = {10.1038/s41586-025-09422-z},
+  url          = {https://www.nature.com/articles/s41586-025-09422-z}
+}
+
+@misc{team2025kimi,
+  author       = {{Kimi Team} and Angang Du and Bofei Gao and Bowei Xing and Changjiu Jiang and Cheng Chen and Cheng Li and Chenjun Xiao and Chenzhuang Du and Chonghua Liao and Chuning Tang and Congcong Wang and others},
+  title        = {{Kimi} k1.5: Scaling Reinforcement Learning with {LLMs}},
+  howpublished = {arXiv:2501.12599},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2501.12599}
+}
+
+@misc{song2025r1searcher,
+  author       = {Song, Huatong and Jiang, Jinhao and Min, Yingqian and Chen, Jie and Chen, Zhipeng and Zhao, Wayne Xin and Fang, Lei and Wen, Ji-Rong},
+  title        = {{R1-Searcher}: Incentivizing the Search Capability in {LLMs} via Reinforcement Learning},
+  howpublished = {arXiv:2503.05592},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2503.05592}
+}
+
+@misc{muennighoff2025s1,
+  author       = {Muennighoff, Niklas and Yang, Zitong and Shi, Weijia and Li, Xiang Lisa and Fei-Fei, Li and Hajishirzi, Hannaneh and Zettlemoyer, Luke and Liang, Percy and Candes, Emmanuel and Hashimoto, Tatsunori},
+  title        = {{s1}: Simple Test-Time Scaling},
+  howpublished = {arXiv:2501.19393},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2501.19393}
+}
+
+@misc{jin2025searchr1,
+  author       = {Jin, Bowen and Zeng, Hansi and Yue, Zhenrui and Yoon, Jinsung and Arik, Sercan and Wang, Dong and Zamani, Hamed and Han, Jiawei},
+  title        = {{Search-R1}: Training {LLMs} to Reason and Leverage Search Engines with Reinforcement Learning},
+  howpublished = {arXiv:2503.09516},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2503.09516}
+}
+
+@inproceedings{zhou2025walle,
+  author       = {Zhou, Siyu and Zhou, Tianyi and Yang, Yijun and Long, Guodong and Ye, Deheng and Jiang, Jing and Zhang, Chengqi},
+  title        = {{WALL-E}: World Alignment by Neurosymbolic Learning Improves World Model-Based {LLM} Agents},
+  booktitle    = {Proc. NeurIPS, vol. 38},
+  pages        = {72846--72885},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2504.15785}
+}
+
+@inproceedings{wu2025webdancer,
+  author       = {Wu, Jialong and Li, Baixuan and Fang, Runnan and Yin, Wenbiao and Zhang, Liwen and Wang, Zhenglin and Tao, Zhengwei and Zhang, Dingchu and Xi, Zekun and Tang, Xiangru and Jiang, Yong and Xie, Pengjun and Huang, Fei and Zhou, Jingren},
+  title        = {{WebDancer}: Towards Autonomous Information Seeking Agency},
+  booktitle    = {Proc. NeurIPS, vol. 38},
+  year         = {2025},
+  url          = {https://proceedings.neurips.cc/paper_files/paper/2025/file/af043aee9cb137785d93195c6cf4cd96-Paper-Conference.pdf}
+}
+
+@misc{liu2025webexplorer,
+  author       = {Liu, Junteng and Li, Yunji and Zhang, Chi and Li, Jingyang and Chen, Ali and Ji, Ke and Cheng, Weiyu and Wu, Zijia and Du, Chengyu and Xu, Qidi and Song, Jiayuan and Zhu, Zhengmao and Chen, Wenhu and Zhao, Pengyu and He, Junxian},
+  title        = {{WebExplorer}: Explore and Evolve for Training Long-Horizon Web Agents},
+  howpublished = {arXiv:2509.06501},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2509.06501}
+}
+
+@misc{yuan2025vcppo,
+  author       = {Yuan, Yufeng and Yue, Yu and Zhu, Ruofei and Fan, Tiantian and Yan, Lin},
+  title        = {What's Behind {PPO}'s Collapse in Long-{CoT}? Value Optimization Holds the Secret},
+  howpublished = {arXiv:2503.01491},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2503.01491}
+}
+
+@misc{yang2026openwebrl,
+  author       = {Yang, Rui and Wu, Qianhui and Chen, Yuxi and Bai, Hao and Yao, Wenlin and Cheng, Hao and Peng, Baolin and Zhang, Huan and Zhang, Tong and Gao, Jianfeng},
+  title        = {{OpenWebRL}: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents},
+  howpublished = {arXiv:2606.02031},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2606.02031}
+}
+
+@inproceedings{yu2026proact,
+  author       = {Yu, Yangbin and Yang, Mingyu and Li, Junyou and Gao, Yiming and Liu, Feiyu and Yang, Yijun and Lin, Zichuan and Lyu, Jiafei and Liu, Yicheng and Lu, Zhicong and Ye, Deheng and Jiang, Jie},
+  title        = {{ProAct}: Agentic Lookahead in Interactive Environments},
+  booktitle    = {Proc. ECCV},
+  pages        = {312--331},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2602.05327}
+}
+
+@misc{dou2026webcoder,
+  author       = {Dou, Zijun and Yang, Zhen and Liu, Xijun and Zhou, Dongzhuoran and Zeng, Aohan and Tang, Jie},
+  title        = {{WebCoder}: Scaling General Frontend Development with Artifact-Grounded Agentic Reinforcement Learning},
+  howpublished = {arXiv:2610.23104},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2610.23104}
+}
+
+%% ---------------------------------------------------------------------
+%% Real-World Applications Outside Games & Text
+%% ---------------------------------------------------------------------
+
+@inproceedings{achiam2017constrai,
+  author       = {Joshua Achiam and David Held and Aviv Tamar and Pieter Abbeel},
+  title        = {Constrained Policy Optimization},
+  booktitle    = {Proc. ICML},
+  volume       = {70},
+  year         = {2017},
+  url          = {https://arxiv.org/abs/1705.10528}
 }
 
 @misc{openai2018learning,
@@ -1073,6 +1171,42 @@
   url          = {https://arxiv.org/abs/1806.10293}
 }
 
+@article{komorowski2018artificial,
+  author       = {Matthieu Komorowski and Leo A. Celi and Omar Badawi and Anthony C. Gordon and Aldo A. Faisal},
+  title        = {The Artificial Intelligence Clinician learns optimal treatment strategies for sepsis in intensive care},
+  journal      = {Nature Medicine},
+  volume       = {24},
+  pages        = {1716--1720},
+  year         = {2018},
+  doi          = {10.1038/s41591-018-0213-5}
+}
+
+@inproceedings{wei2019colight,
+  author       = {Hua Wei and Nan Xu and Huichu Zhang and Guanjie Zheng and Xinshi Zang and Chacha Chen and Weinan Zhang and Yanmin Zhu and Kai Xu and Zhenhui Li},
+  title        = {{CoLight}: Learning Network-level Cooperation for Traffic Signal Control},
+  booktitle    = {Proc. ACM CIKM},
+  year         = {2019},
+  url          = {https://arxiv.org/abs/1905.05717}
+}
+
+@misc{liu2020finrl,
+  author       = {Xiao-Yang Liu and Hongyang Yang and Qian Chen and Runjia Zhang and Liuqing Yang and Bowen Xiao and Christina Dan Wang},
+  title        = {{FinRL}: A Deep Reinforcement Learning Library for Automated Stock Trading in Quantitative Finance},
+  howpublished = {arXiv:2011.09607},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2011.09607}
+}
+
+@article{mirhoseini2021graph,
+  author       = {Azalia Mirhoseini and Anna Goldie and Mustafa Yazgan and Joe Jiang and Ebrahim Songhori and Shen Wang and Young-Joon Lee and Eric Johnson and Kavya Pathak and Nova Nazi and others},
+  title        = {A graph placement methodology for fast chip design},
+  journal      = {Nature},
+  volume       = {594},
+  pages        = {207--212},
+  year         = {2021},
+  doi          = {10.1038/s41586-021-03544-w}
+}
+
 @inproceedings{rudin2021learning,
   author       = {Nikita Rudin and David Hoeller and Philipp Reist and Marco Hutter},
   title        = {Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning},
@@ -1080,6 +1214,22 @@
   volume       = {164},
   year         = {2022},
   url          = {https://arxiv.org/abs/2109.11978}
+}
+
+@inproceedings{chi2023diffusio,
+  author       = {Cheng Chi and Zhenjia Xu and Siyuan Feng and Eric Cousineau and Yilun Du and Benjamin Burchfiel and Russ Tedrake and Shuran Song},
+  title        = {Diffusion Policy: Visuomotor Policy Learning via Action Diffusion},
+  booktitle    = {Proc. RSS},
+  year         = {2023},
+  url          = {https://arxiv.org/abs/2303.04137}
+}
+
+@inproceedings{brohan2022rt,
+  author       = {Anthony Brohan and Noah Brown and Justice Carbajal and Yevgen Chebotar and Joseph Dabis and Chelsea Finn and Keerthana Gopalakrishnan and Karol Hausman and Alex Herzog and Jasmine Hsu and Julian Ibarz and Brian Ichter and others},
+  title        = {{RT-1}: Robotics Transformer for Real-World Control at Scale},
+  booktitle    = {Proc. RSS},
+  year         = {2023},
+  url          = {https://arxiv.org/abs/2212.06817}
 }
 
 @inproceedings{brohan2023rt,
@@ -1099,116 +1249,16 @@
   url          = {https://arxiv.org/abs/2310.08864}
 }
 
-@inproceedings{yuan2024self,
-  author       = {Weizhe Yuan and Richard Yuanzhe Pang and Kyunghyun Cho and Xian Li and Sainbayar Sukhbaatar and Jing Xu and Jason Weston},
-  title        = {Self-Rewarding Language Models},
-  booktitle    = {Proc. ICML},
-  volume       = {235},
-  pages        = {57905--57923},
+@article{radosavovic2024humanoid,
+  author       = {Radosavovic, Ilija and Xiao, Tete and Zhang, Bike and Darrell, Trevor and Malik, Jitendra and Sreenath, Koushil},
+  title        = {Real-World Humanoid Locomotion with Reinforcement Learning},
+  journal      = {Science Robotics},
+  volume       = {9},
+  number       = {89},
+  pages        = {eadi9579},
   year         = {2024},
-  url          = {https://arxiv.org/abs/2401.10020}
-}
-
-@misc{zhao2025absolute,
-  author       = {Andrew Zhao and Yiran Wu and Yang Yue and Tong Wu and Quentin Xu and Matthieu Lin and Shenzhi Wang and Qingyun Wu and Zilong Zheng and Gao Huang},
-  title        = {Absolute Zero: Reinforced Self-play Reasoning with Zero Data},
-  howpublished = {arXiv:2505.03335},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2505.03335}
-}
-
-@inproceedings{petrenko2020sample,
-  author       = {Aleksei Petrenko and Zhehui Huang and Tushar Kumar and Gaurav Sukhatme and Vladlen Koltun},
-  title        = {Sample Factory: Egocentric {3D} Control from Pixels at 100000 {FPS} with Asynchronous Reinforcement Learning},
-  booktitle    = {Proc. ICML},
-  volume       = {119},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/2006.11751}
-}
-
-@article{huang2021cleanrl,
-  author       = {Shengyi Huang and Rousslan Fernand Julien Dossa and Chang Ye and Jeff Braga},
-  title        = {{CleanRL}: High-quality Single-file Implementations of Deep Reinforcement Learning Algorithms},
-  journal      = {J. Mach. Learn. Res.},
-  volume       = {23},
-  number       = {274},
-  pages        = {1--18},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2111.08819}
-}
-
-@inproceedings{pathak2019learning,
-  author       = {Deepak Pathak and Chris Lu and Trevor Darrell and Phillip Isola and Alexei A. Efros},
-  title        = {Learning to Control Self-Assembling Morphologies: A Study of Generalization via Modularity},
-  booktitle    = {Proc. NeurIPS, vol. 32},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1902.05546}
-}
-
-@inproceedings{brohan2022rt,
-  author       = {Anthony Brohan and Noah Brown and Justice Carbajal and Yevgen Chebotar and Joseph Dabis and Chelsea Finn and Keerthana Gopalakrishnan and Karol Hausman and Alex Herzog and Jasmine Hsu and Julian Ibarz and Brian Ichter and others},
-  title        = {{RT-1}: Robotics Transformer for Real-World Control at Scale},
-  booktitle    = {Proc. RSS},
-  year         = {2023},
-  url          = {https://arxiv.org/abs/2212.06817}
-}
-
-@misc{fujimoto2019benchmar,
-  author       = {Scott Fujimoto and Edoardo Conti and Mohammad Ghavamzadeh and Joelle Pineau},
-  title        = {Benchmarking Batch Deep Reinforcement Learning Algorithms},
-  howpublished = {arXiv:1910.01708},
-  year         = {2019},
-  url          = {https://arxiv.org/abs/1910.01708}
-}
-
-@inproceedings{alonso2024diffusio,
-  author       = {Eloi Alonso and Adam Jelley and Vincent Micheli and Anssi Kanervisto and Amos Storkey and Tim Pearce and Fran{\c{c}}ois Fleuret},
-  title        = {Diffusion for World Modeling: Visual Details Matter in {Atari}},
-  booktitle    = {Proc. NeurIPS, vol. 37},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2405.12399}
-}
-
-@inproceedings{bakhtin2022masterin,
-  author       = {Anton Bakhtin and David J Wu and Adam Lerer and Jonathan Gray and Athul Paul Jacob and Gabriele Farina and Alexander H Miller and Noam Brown},
-  title        = {Mastering the Game of No-Press Diplomacy via Human-Regularized Reinforcement Learning and Planning},
-  booktitle    = {Proc. ICLR},
-  year         = {2023},
-  url          = {https://arxiv.org/abs/2210.05492}
-}
-
-@inproceedings{hessel2017rainbow,
-  author       = {Matteo Hessel and Joseph Modayil and Hado van Hasselt and Tom Schaul and Georg Ostrovski and Will Dabney and Dan Horgan and Bilal Piot and Mohammad Azar and David Silver},
-  title        = {{Rainbow}: Combining Improvements in Deep Reinforcement Learning},
-  booktitle    = {Proceedings of the 32nd AAAI Conference on Artificial Intelligence (AAAI)},
-  year         = {2018},
-  url          = {https://arxiv.org/abs/1710.02298}
-}
-
-@inproceedings{bacon2016option,
-  author       = {Pierre-Luc Bacon and Jean Harb and Doina Precup},
-  title        = {The Option-Critic Architecture},
-  booktitle    = {Proceedings of the 31st AAAI Conference on Artificial Intelligence (AAAI)},
-  year         = {2017},
-  url          = {https://arxiv.org/abs/1609.05140}
-}
-
-@inproceedings{janner2021offline,
-  author       = {Michael Janner and Qiyang Li and Sergey Levine},
-  title        = {Offline Reinforcement Learning as One Big Sequence Modeling Problem},
-  booktitle    = {Proc. NeurIPS, vol. 34},
-  year         = {2021},
-  url          = {https://arxiv.org/abs/2106.02039}
-}
-
-@article{silver2021reward,
-  author       = {David Silver and Satinder Singh and Doina Precup and Richard S. Sutton},
-  title        = {Reward is enough},
-  journal      = {Artificial Intelligence},
-  volume       = {299},
-  pages        = {103535},
-  year         = {2021},
-  doi          = {10.1016/j.artint.2021.103535}
+  doi          = {10.1126/scirobotics.adi9579},
+  url          = {https://arxiv.org/abs/2303.03381}
 }
 
 @article{trinh2024solving,
@@ -1221,77 +1271,34 @@
   doi          = {10.1038/s41586-023-06747-5}
 }
 
-@article{mirhoseini2021graph,
-  author       = {Azalia Mirhoseini and Anna Goldie and Mustafa Yazgan and Joe Jiang and Ebrahim Songhori and Shen Wang and Young-Joon Lee and Eric Johnson and Kavya Pathak and Nova Nazi and others},
-  title        = {A graph placement methodology for fast chip design},
-  journal      = {Nature},
-  volume       = {594},
-  pages        = {207--212},
+%% ---------------------------------------------------------------------
+%% Frontier & Open Problems
+%% ---------------------------------------------------------------------
+
+@article{silver2021reward,
+  author       = {David Silver and Satinder Singh and Doina Precup and Richard S. Sutton},
+  title        = {Reward is enough},
+  journal      = {Artificial Intelligence},
+  volume       = {299},
+  pages        = {103535},
   year         = {2021},
-  doi          = {10.1038/s41586-021-03544-w}
+  doi          = {10.1016/j.artint.2021.103535}
 }
 
-@article{komorowski2018artificial,
-  author       = {Matthieu Komorowski and Leo A. Celi and Omar Badawi and Anthony C. Gordon and Aldo A. Faisal},
-  title        = {The Artificial Intelligence Clinician learns optimal treatment strategies for sepsis in intensive care},
-  journal      = {Nature Medicine},
-  volume       = {24},
-  pages        = {1716--1720},
-  year         = {2018},
-  doi          = {10.1038/s41591-018-0213-5}
+@misc{NiTanLiu2025grpo,
+  author       = {Ni, Kangqi and Tan, Zhen and Liu, Zijie and Li, Pingzhi and Chen, Tianlong},
+  title        = {Can {GRPO} Help {LLMs} Transcend Their Pretraining Origin?},
+  howpublished = {arXiv:2510.15990},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2510.15990}
 }
 
-@article{meta2022human,
-  author       = {{Meta Fundamental AI Research Diplomacy Team (FAIR)} and Anton Bakhtin and Noam Brown and Emily Dinan and Gabriele Farina and Colin Flaherty and Daniel Fried and Andrew Goff and Jonathan Gray and Hengyuan Hu and others},
-  title        = {Human-level play in the game of Diplomacy by combining language models with strategic reasoning},
-  journal      = {Science},
-  volume       = {378},
-  number       = {6624},
-  pages        = {1067--1074},
-  year         = {2022},
-  doi          = {10.1126/science.ade9097}
-}
-
-@inproceedings{ye2020mastering,
-  author       = {Ye, Deheng and Liu, Zhao and Sun, Mingfei and Shi, Bei and Zhao, Peilin and Wu, Hao and Yu, Hongsheng and Yang, Shaojie and Wu, Xipeng and Guo, Qingwei and Chen, Qiaobo and Yin, Yinyuting and Zhang, Hao and Shi, Tengfei and Wang, Liang and Fu, Qiang and Yang, Wei and Huang, Lanxiao},
-  title        = {Mastering Complex Control in {MOBA} Games with Deep Reinforcement Learning},
-  booktitle    = {Proc. AAAI},
-  pages        = {6672--6679},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/1912.09729}
-}
-
-@inproceedings{ye2020towards,
-  author       = {Ye, Deheng and Chen, Guibin and Zhang, Wen and Chen, Sheng and Yuan, Bo and Liu, Bo and Chen, Jia and Liu, Zhao and Qiu, Fuhao and Yu, Hongsheng and Yin, Yinyuting and Shi, Bei and Wang, Liang and Shi, Tengfei and Fu, Qiang and Yang, Wei and Huang, Lanxiao and Liu, Wei},
-  title        = {Towards Playing Full {MOBA} Games with Deep Reinforcement Learning},
-  booktitle    = {Proc. NeurIPS, vol. 33},
-  pages        = {621--632},
-  year         = {2020},
-  url          = {https://arxiv.org/abs/2011.12692}
-}
-
-@inproceedings{lin2022juewumc,
-  author       = {Lin, Zichuan and Li, Junyou and Shi, Jianing and Ye, Deheng and Fu, Qiang and Yang, Wei},
-  title        = {{JueWu-MC}: Playing {Minecraft} with Sample-Efficient Hierarchical Reinforcement Learning},
-  booktitle    = {Proceedings of the 31st International Joint Conference on Artificial Intelligence (IJCAI)},
-  year         = {2022},
-  url          = {https://arxiv.org/abs/2112.04907}
-}
-
-@article{liu2023rltf,
-  author       = {Liu, Jiate and Zhu, Yiqin and Xiao, Kaiwen and Fu, Qiang and Han, Xiao and Yang, Wei and Ye, Deheng},
-  title        = {{RLTF}: Reinforcement Learning from Unit Test Feedback},
-  journal      = {Trans. Mach. Learn. Res.},
-  year         = {2023},
-  url          = {https://arxiv.org/abs/2307.04349}
-}
-
-@article{li2024more,
-  author       = {Li, Junyou and Zhang, Qin and Yu, Yangbin and Fu, Qiang and Ye, Deheng},
-  title        = {More Agents Is All You Need},
-  journal      = {Trans. Mach. Learn. Res.},
-  year         = {2024},
-  url          = {https://arxiv.org/abs/2402.05120}
+@inproceedings{yue2025does,
+  author       = {Yue, Yang and Chen, Zhiqi and Lu, Rui and Zhao, Andrew and Wang, Zhaokai and Song, Shiji and Huang, Gao},
+  title        = {Does Reinforcement Learning Really Incentivize Reasoning Capacity in {LLMs} Beyond the Base Model?},
+  booktitle    = {Proc. NeurIPS, vol. 38},
+  year         = {2025},
+  url          = {https://arxiv.org/abs/2504.13837}
 }
 
 @misc{yang2025entropic,
@@ -1302,20 +1309,42 @@
   url          = {https://arxiv.org/abs/2511.15248}
 }
 
-@inproceedings{yu2026proact,
-  author       = {Yu, Yangbin and Yang, Mingyu and Li, Junyou and Gao, Yiming and Liu, Feiyu and Yang, Yijun and Lin, Zichuan and Lyu, Jiafei and Liu, Yicheng and Lu, Zhicong and Ye, Deheng and Jiang, Jie},
-  title        = {{ProAct}: Agentic Lookahead in Interactive Environments},
-  booktitle    = {Proc. ECCV},
-  pages        = {312--331},
+@misc{WachiKinoshita2026relative,
+  author       = {Wachi, Akifumi and Kinoshita, Hirota and Takakura, Shokichi and Higuchi, Rei and Suzuki, Taiji},
+  title        = {A Relative-Budget Theory for Reinforcement Learning with Verifiable Rewards in Large Language Model Reasoning},
+  howpublished = {arXiv:2602.01523},
   year         = {2026},
-  url          = {https://arxiv.org/abs/2602.05327}
+  url          = {https://arxiv.org/abs/2602.01523}
 }
 
-@inproceedings{zhou2025walle,
-  author       = {Zhou, Siyu and Zhou, Tianyi and Yang, Yijun and Long, Guodong and Ye, Deheng and Jiang, Jing and Zhang, Chengqi},
-  title        = {{WALL-E}: World Alignment by Neurosymbolic Learning Improves World Model-Based {LLM} Agents},
-  booktitle    = {Proc. NeurIPS, vol. 38},
-  pages        = {72846--72885},
-  year         = {2025},
-  url          = {https://arxiv.org/abs/2504.15785}
+@misc{yang2026guidedrlvr,
+  author       = {Yang, Bo and Zhang, Zishuai and Li, Weihua and Zhang, Qinnan and Wen, Sijia and Zhang, Hainan},
+  title        = {Guided-{RLVR}: Guided Exploration in Reinforcement Learning with Verifiable Rewards},
+  howpublished = {arXiv:2610.37041},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2610.37041}
+}
+
+@misc{huang2026implicit,
+  author       = {Huang, Yu and Wen, Zixin and Chi, Yuejie and Wei, Yuting and Singh, Aarti and Liang, Yingbin and Chen, Yuxin},
+  title        = {On the Emergence of Implicit Curriculum in {RLVR} Learning Dynamics},
+  howpublished = {arXiv:2602.14872},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2602.14872}
+}
+
+@misc{wei2026backtracking,
+  author       = {Wei, Stanley and Kim, Juno},
+  title        = {Provable Benefits of {RLVR} over {SFT} for Reasoning Models: Learning to Backtrack Efficiently},
+  howpublished = {arXiv:2606.22938},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2606.22938}
+}
+
+@misc{BarzilaiWolf2026compositional,
+  author       = {Barzilai, Daniel and Wolf, Yotam and Basri, Ronen},
+  title        = {When Is Compositional Reasoning Learnable from Verifiable Rewards?},
+  howpublished = {arXiv:2602.07992},
+  year         = {2026},
+  url          = {https://arxiv.org/abs/2602.07992}
 }

@@ -6,9 +6,7 @@
 
 ## Overview
 
-A curated taxonomy and reading list of modern reinforcement learning, organized along three structural axes: **Prior Competence**, **Evaluator Fidelity**, and **Transition Access**. The catalog spans game self-play, world models, offline RL, preference post-training, verifiable-reward reasoning, and interactive agents.
-
-While algorithmic terms such as Monte Carlo tree search (MCTS), value estimation, clipped policy ratios, offline conservatism, and self-play recur across decades, the operating assumptions behind them shift substantially across domains. This repository groups primary literature into overlapping technical regimes with structured reading tables and machine-readable BibTeX and CSV exports.
+A curated taxonomy and reading list of modern reinforcement learning organized along three structural axes: **Prior Competence**, **Evaluator Fidelity**, and **Transition Access**. Algorithmic primitives such as Monte Carlo tree search (MCTS), value estimation, clipped policy ratios, offline conservatism, and self-play recur across game self-play, world models, offline RL, preference post-training, verifiable-reward reasoning, and interactive agents, yet their operating assumptions shift substantially across domains. This repository groups 154 primary papers (2015–2026) into overlapping technical regimes, paired with synchronized BibTeX and CSV catalogs.
 
 <p align="center" id="taxonomy-overview">
   <img src="assets/modern_rl_taxonomy.png" alt="Methodological lineages versus cross-era functional analogies across four overlapping eras of modern reinforcement learning" width="100%" />
@@ -260,8 +258,8 @@ All 154 entries are synchronized across `README.md`, [`papers/papers_catalog.csv
 
 ## Data & BibTeX
 
-- **[`papers/modern_rl.bib`](papers/modern_rl.bib)**: 7-bit ASCII BibTeX catalog covering all 154 curated papers, with direct DOI or arXiv URLs on every entry.
-- **[`papers/papers_catalog.csv`](papers/papers_catalog.csv)**: UTF-8 CSV table (`cite_key`, `year`, `category`, `title`, `authors`, `venue`, `doi_or_url`) with full author lists.
+- **[`papers/modern_rl.bib`](papers/modern_rl.bib)**: 7-bit ASCII BibTeX catalog covering all 154 papers, grouped by taxonomy section and ordered chronologically to match `README.md`, with direct DOI or arXiv URLs on every entry.
+- **[`papers/papers_catalog.csv`](papers/papers_catalog.csv)**: UTF-8 (LF) CSV table (`cite_key`, `year`, `category`, `title`, `authors`, `venue`, `doi_or_url`) with full author lists.
 - **[`assets/modern_rl_taxonomy.png`](assets/modern_rl_taxonomy.png)**: High-resolution taxonomy diagram mapping methodological lineages versus cross-era functional analogies.
 
 **Using with LaTeX / Overleaf.** Upload `papers/modern_rl.bib` to your project root and include it with:
