@@ -1,0 +1,73 @@
+name: Submit a Paper
+description: Suggest a primary paper or metadata update for Awesome Modern RL
+title: "[Paper]: "
+labels: ["paper-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a primary paper to add to **Awesome Modern RL**, or report a metadata/venue update. Please check `papers/papers_catalog.csv` first to avoid duplicates.
+
+  - type: input
+    id: title
+    attributes:
+      label: Paper Title
+      placeholder: "e.g., Proximal Policy Optimization Algorithms"
+    validations:
+      required: true
+
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+      placeholder: "e.g., John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov"
+    validations:
+      required: true
+
+  - type: input
+    id: year_venue
+    attributes:
+      label: Year & Venue
+      placeholder: "e.g., 2025, NeurIPS (or 2026, arXiv)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section / Era
+      options:
+        - "Foundational Context & Surveys"
+        - "Era I (2016–2018): Self-Play & Deep RL Foundations"
+        - "Era II (2018–2022): Large-Scale RL, World Models & Offline RL"
+        - "Era III (2020–2023): Preference Post-Training (RLHF & Direct Alignment)"
+        - "Era IV (2023–Present): Verifiable-Reward RL for Reasoning & Interactive Agents"
+        - "Real-World Applications Outside Games & Text"
+        - "Frontier & Open Problems"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: arXiv or DOI URL
+      placeholder: "https://arxiv.org/abs/2501.00000"
+    validations:
+      required: true
+
+  - type: input
+    id: code_url
+    attributes:
+      label: Code / Project URL (optional)
+      placeholder: "https://github.com/..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: note
+    attributes:
+      label: Brief Note (optional)
+      description: Briefly explain how this paper relates to prior competence, evaluator fidelity, or transition access.
+      placeholder: "1–3 sentences on why this paper belongs in the selected section."
+    validations:
+      required: false

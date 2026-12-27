@@ -1,6 +1,6 @@
 # Awesome Modern Reinforcement Learning
 
-**154 curated papers** · **2015–2026** · [Taxonomy](#taxonomy-overview) · [Reading List](#curated-reading-list) · [BibTeX](papers/modern_rl.bib) · [CSV](papers/papers_catalog.csv) · [CC BY 4.0](LICENSE)
+**154 curated papers** · **2015–2026** · [Interactive Paper Explorer & BibTeX](https://yedeheng.github.io/Awesome-Modern-RL/) · [Taxonomy](#taxonomy-overview) · [Reading List](#curated-reading-list) · [BibTeX](papers/modern_rl.bib) · [CSV](papers/papers_catalog.csv) · [CC BY 4.0](LICENSE)
 
 ---
 
@@ -43,7 +43,7 @@ Grouping systems by algorithmic family alone obscures why identical update rules
 | [Frontier & Open Problems](#frontier--open-problems) | `pass@k` elicitation, entropy control, implicit curriculum, RLVR theory | 9 |
 | **Total** | **2015–2026 primary literature** | **154** |
 
-Utilities: [Data & BibTeX](#data--bibtex) · [Contributing](#contributing) · [Citation](#citation) · [License](#license)
+Utilities: [Open-Source RL Frameworks](#open-source-rl-frameworks) · [Data & BibTeX](#data--bibtex) · [Contributing](#contributing) · [Citation](#citation) · [License](#license)
 
 ---
 
@@ -253,6 +253,23 @@ All 154 entries are synchronized across `README.md`, [`papers/papers_catalog.csv
 | 2026 | On the Emergence of Implicit Curriculum in RLVR Learning Dynamics | Yu Huang et al. | arXiv | [arXiv:2602.14872](https://arxiv.org/abs/2602.14872) |
 | 2026 | Provable Benefits of RLVR over SFT for Reasoning Models: Learning to Backtrack Efficiently | Stanley Wei & Juno Kim | arXiv | [arXiv:2606.22938](https://arxiv.org/abs/2606.22938) |
 | 2026 | When Is Compositional Reasoning Learnable from Verifiable Rewards? | Daniel Barzilai et al. | arXiv | [arXiv:2602.07992](https://arxiv.org/abs/2602.07992) |
+
+---
+
+## Open-Source RL Frameworks
+
+Widely used open-source codebases spanning large-scale LLM post-training (RLHF / RLVR / agentic RL) and classic/deep RL research:
+
+| Framework | Focus | Representative Algorithms | Engine / Backend | Repository |
+|---|---|---|---|---|
+| **veRL** | Scalable LLM RL & RLVR post-training | PPO, Dual-Clip PPO, GRPO, DAPO, ReMax, RLOO | Ray, FSDP / Megatron-LM, vLLM / SGLang | [verl-project/verl](https://github.com/verl-project/verl) |
+| **OpenRLHF** | Distributed RLHF & reasoning post-training | PPO, GRPO, REINFORCE++, RLOO, DPO | Ray, DeepSpeed ZeRO, vLLM | [OpenRLHF/OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) |
+| **TRL** | General-purpose LLM alignment & RLVR | SFT, DPO, PPO, GRPO, RLOO, Online DPO | PyTorch, Accelerate / DeepSpeed, vLLM | [huggingface/trl](https://github.com/huggingface/trl) |
+| **SkyRL** | Modular multi-turn agentic RL & RLVR | PPO, GRPO, DAPO | Ray, FSDP / Megatron-LM, vLLM / SGLang | [skyrl-project/SkyRL](https://github.com/skyrl-project/SkyRL) |
+| **AReaL** | Asynchronous decoupled RL for reasoning & agents | PPO, GRPO, DAPO, Dr. GRPO | PyTorch, FSDP / Megatron-LM, SGLang / vLLM | [areal-project/AReaL](https://github.com/areal-project/AReaL) |
+| **slime** | Megatron-native LLM & agent RL post-training | PPO, GRPO, GSPO, DAPO | Ray, Megatron-LM, SGLang | [THUDM/slime](https://github.com/THUDM/slime) |
+| **Tianshou** | Modular deep & offline RL library | DQN, Rainbow, PPO, SAC, TD3, CQL | PyTorch, Gymnasium / PettingZoo | [thu-ml/tianshou](https://github.com/thu-ml/tianshou) |
+| **CleanRL** | Single-file reproducible RL baselines | DQN, C51, PPO, SAC, TD3, RND | PyTorch / JAX, Gymnasium / EnvPool | [vwxyzjn/cleanrl](https://github.com/vwxyzjn/cleanrl) |
 
 ---
 
