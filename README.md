@@ -215,6 +215,7 @@ All 154 entries are synchronized across `README.md`, [`papers/papers_catalog.csv
 | 2025 | What's Behind PPO's Collapse in Long-CoT? Value Optimization Holds the Secret | Yufeng Yuan et al. | arXiv | [arXiv:2503.01491](https://arxiv.org/abs/2503.01491) |
 | 2026 | OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents | Rui Yang et al. | arXiv | [arXiv:2606.02031](https://arxiv.org/abs/2606.02031) |
 | 2026 | ProAct: Agentic Lookahead in Interactive Environments | Yangbin Yu et al. | ECCV | [arXiv:2602.05327](https://arxiv.org/abs/2602.05327) |
+| 2026 | Tail-Likelihood Reinforcement Learning | Shrinivas Ramasubramanian et al. | arXiv | [arXiv:2609.02987](https://arxiv.org/abs/2609.02987) |
 | 2026 | WebCoder: Scaling General Frontend Development with Artifact-Grounded Agentic Reinforcement Learning | Zijun Dou et al. | arXiv | [arXiv:2610.23104](https://arxiv.org/abs/2610.23104) |
 
 ### Real-World Applications Outside Games & Text
