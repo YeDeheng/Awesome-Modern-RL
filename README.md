@@ -1,12 +1,12 @@
 # Awesome Modern Reinforcement Learning
 
-**154 curated papers** · **2015–2026** · [Interactive Paper Explorer & BibTeX](https://yedeheng.github.io/Awesome-Modern-RL/) · [Taxonomy](#taxonomy-overview) · [Reading List](#curated-reading-list) · [BibTeX](papers/modern_rl.bib) · [CSV](papers/papers_catalog.csv) · [CC BY 4.0](LICENSE)
+**155 curated papers** · **2015–2026** · [Interactive Paper Explorer & BibTeX](https://yedeheng.github.io/Awesome-Modern-RL/) · [Taxonomy](#taxonomy-overview) · [Reading List](#curated-reading-list) · [BibTeX](papers/modern_rl.bib) · [CSV](papers/papers_catalog.csv) · [CC BY 4.0](LICENSE)
 
 ---
 
 ## Overview
 
-A curated taxonomy and reading list of modern reinforcement learning organized along three structural axes: **Prior Competence**, **Evaluator Fidelity**, and **Transition Access**. Algorithmic primitives such as Monte Carlo tree search (MCTS), value estimation, clipped policy ratios, offline conservatism, and self-play recur across game self-play, world models, offline RL, preference post-training, verifiable-reward reasoning, and interactive agents, yet their operating assumptions shift substantially across domains. This repository groups 154 primary papers (2015–2026) into overlapping technical regimes, paired with synchronized BibTeX and CSV catalogs.
+A curated taxonomy and reading list of modern reinforcement learning organized along three structural axes: **Prior Competence**, **Evaluator Fidelity**, and **Transition Access**. Algorithmic primitives such as Monte Carlo tree search (MCTS), value estimation, clipped policy ratios, offline conservatism, and self-play recur across game self-play, world models, offline RL, preference post-training, verifiable-reward reasoning, and interactive agents, yet their operating assumptions shift substantially across domains. This repository groups 155 primary papers (2015–2026) into overlapping technical regimes, paired with synchronized BibTeX and CSV catalogs.
 
 <p align="center" id="taxonomy-overview">
   <img src="assets/modern_rl_taxonomy.png" alt="Methodological lineages versus cross-era functional analogies across four overlapping eras of modern reinforcement learning" width="100%" />
@@ -38,10 +38,10 @@ Grouping systems by algorithmic family alone obscures why identical update rules
 | [Era I (2016–2018): Self-Play & Deep RL Foundations](#era-i-20162018-self-play--deep-rl-foundations) | MCTS self-play, policy gradients, distributional RL, intrinsic exploration | 19 |
 | [Era II (2018–2022): Large-Scale RL, World Models & Offline RL](#era-ii-20182022-large-scale-rl-world-models--offline-rl) | Off-policy control, distributed MARL, world models, offline RL | 62 |
 | [Era III (2020–2023): Preference Post-Training (RLHF & Direct Alignment)](#era-iii-20202023-preference-post-training-rlhf--direct-alignment) | Reward modeling, KL-anchored RLHF, reward hacking, DPO | 15 |
-| [Era IV (2023–Present): Verifiable-Reward RL for Reasoning & Interactive Agents](#era-iv-2023present-verifiable-reward-rl-for-reasoning--interactive-agents) | Verifiers, PRMs, GRPO/RLVR, test-time scaling, web and code agents | 30 |
+| [Era IV (2023–Present): Verifiable-Reward RL for Reasoning & Interactive Agents](#era-iv-2023present-verifiable-reward-rl-for-reasoning--interactive-agents) | Verifiers, PRMs, GRPO/RLVR, test-time scaling, web and code agents | 31 |
 | [Real-World Applications Outside Games & Text](#real-world-applications-outside-games--text) | Robotics/VLA, traffic, finance, chip placement, clinical care, geometry | 14 |
 | [Frontier & Open Problems](#frontier--open-problems) | `pass@k` elicitation, entropy control, implicit curriculum, RLVR theory | 9 |
-| **Total** | **2015–2026 primary literature** | **154** |
+| **Total** | **2015–2026 primary literature** | **155** |
 
 Utilities: [Open-Source RL Frameworks](#open-source-rl-frameworks) · [Data & BibTeX](#data--bibtex) · [Contributing](#contributing) · [Citation](#citation) · [License](#license)
 
@@ -49,7 +49,7 @@ Utilities: [Open-Source RL Frameworks](#open-source-rl-frameworks) · [Data & Bi
 
 ## Curated Reading List
 
-All 154 entries are synchronized across `README.md`, [`papers/papers_catalog.csv`](papers/papers_catalog.csv), and [`papers/modern_rl.bib`](papers/modern_rl.bib). Within each section, papers are ordered chronologically by publication year and alphabetically by title.
+All 155 entries are synchronized across `README.md`, [`papers/papers_catalog.csv`](papers/papers_catalog.csv), and [`papers/modern_rl.bib`](papers/modern_rl.bib). Within each section, papers are ordered chronologically by publication year and alphabetically by title.
 
 ### Foundational Context & Surveys
 
@@ -215,6 +215,7 @@ All 154 entries are synchronized across `README.md`, [`papers/papers_catalog.csv
 | 2025 | What's Behind PPO's Collapse in Long-CoT? Value Optimization Holds the Secret | Yufeng Yuan et al. | arXiv | [arXiv:2503.01491](https://arxiv.org/abs/2503.01491) |
 | 2026 | OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents | Rui Yang et al. | arXiv | [arXiv:2606.02031](https://arxiv.org/abs/2606.02031) |
 | 2026 | ProAct: Agentic Lookahead in Interactive Environments | Yangbin Yu et al. | ECCV | [arXiv:2602.05327](https://arxiv.org/abs/2602.05327) |
+| 2026 | WALL-EVE: World Alignment with Rule Learning in Visual Environments | Siyu Zhou et al. | ECCV | [DOI:10.1007/978-3-032-37372-4_32](https://doi.org/10.1007/978-3-032-37372-4_32) |
 | 2026 | WebCoder: Scaling General Frontend Development with Artifact-Grounded Agentic Reinforcement Learning | Zijun Dou et al. | arXiv | [arXiv:2610.23104](https://arxiv.org/abs/2610.23104) |
 
 ### Real-World Applications Outside Games & Text
@@ -275,7 +276,7 @@ Widely used open-source codebases spanning large-scale LLM post-training (RLHF /
 
 ## Data & BibTeX
 
-- **[`papers/modern_rl.bib`](papers/modern_rl.bib)**: 7-bit ASCII BibTeX catalog covering all 154 papers, grouped by taxonomy section and ordered chronologically to match `README.md`, with direct DOI or arXiv URLs on every entry.
+- **[`papers/modern_rl.bib`](papers/modern_rl.bib)**: 7-bit ASCII BibTeX catalog covering all 155 papers, grouped by taxonomy section and ordered chronologically to match `README.md`, with direct DOI or arXiv URLs on every entry.
 - **[`papers/papers_catalog.csv`](papers/papers_catalog.csv)**: UTF-8 (LF) CSV table (`cite_key`, `year`, `category`, `title`, `authors`, `venue`, `doi_or_url`) with full author lists.
 - **[`assets/modern_rl_taxonomy.png`](assets/modern_rl_taxonomy.png)**: High-resolution taxonomy diagram mapping methodological lineages versus cross-era functional analogies.
 
