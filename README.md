@@ -1,12 +1,14 @@
 # Awesome Modern Reinforcement Learning
 
-**155 curated papers** · **2015–2026** · [Interactive Paper Explorer & BibTeX](https://yedeheng.github.io/Awesome-Modern-RL/) · [Taxonomy](#taxonomy-overview) · [Reading List](#curated-reading-list) · [BibTeX](papers/modern_rl.bib) · [CSV](papers/papers_catalog.csv) · [CC BY 4.0](LICENSE)
+*A curated reading list and BibTeX catalog of 155 primary papers (2015–2026) organized by Prior Competence, Evaluator Fidelity, and Transition Access.*
+
+[Web Explorer](https://yedeheng.github.io/Awesome-Modern-RL/) · [Era I](#era-i-20162018-self-play--deep-rl-foundations) · [Era II](#era-ii-20182022-large-scale-rl-world-models--offline-rl) · [Era III](#era-iii-20202023-preference-post-training-rlhf--direct-alignment) · [Era IV](#era-iv-2023present-verifiable-reward-rl-for-reasoning--interactive-agents) · [Open-Source Frameworks](#open-source-rl-frameworks) · [Contributing](#contributing)
 
 ---
 
 ## Overview
 
-A curated taxonomy and reading list of modern reinforcement learning organized along three structural axes: **Prior Competence**, **Evaluator Fidelity**, and **Transition Access**. Algorithmic primitives such as Monte Carlo tree search (MCTS), value estimation, clipped policy ratios, offline conservatism, and self-play recur across game self-play, world models, offline RL, preference post-training, verifiable-reward reasoning, and interactive agents, yet their operating assumptions shift substantially across domains. This repository groups 155 primary papers (2015–2026) into overlapping technical regimes, paired with synchronized BibTeX and CSV catalogs.
+Algorithmic primitives such as Monte Carlo tree search (MCTS), value estimation, clipped policy ratios, offline conservatism, and self-play recur across game self-play, world models, offline RL, preference post-training, verifiable-reward reasoning, and interactive agents, yet their operating assumptions shift substantially across domains. This repository groups **155 primary papers (2015–2026)** into overlapping technical regimes, paired with synchronized [BibTeX](papers/modern_rl.bib) and [CSV](papers/papers_catalog.csv) catalogs.
 
 <p align="center" id="taxonomy-overview">
   <img src="assets/modern_rl_taxonomy.png" alt="Methodological lineages versus cross-era functional analogies across four overlapping eras of modern reinforcement learning" width="100%" />
@@ -17,9 +19,22 @@ A curated taxonomy and reading list of modern reinforcement learning organized a
 
 ---
 
+## Era Overview
+
+| Section | Period | Focus | Papers |
+|---|---|---|---:|
+| [Foundational Context & Surveys](#foundational-context--surveys) | 2015–2025 | Pre-2016 baselines (DQN, TRPO) and prior RL / RLHF surveys | 5 |
+| [Era I: Self-Play & Deep RL Foundations](#era-i-20162018-self-play--deep-rl-foundations) | 2016–2018 | MCTS self-play, policy gradients, distributional RL, intrinsic exploration | 19 |
+| [Era II: Large-Scale RL, World Models & Offline RL](#era-ii-20182022-large-scale-rl-world-models--offline-rl) | 2018–2022 | Off-policy control, distributed MARL, world models, offline RL | 62 |
+| [Era III: Preference Post-Training (RLHF & Direct Alignment)](#era-iii-20202023-preference-post-training-rlhf--direct-alignment) | 2020–2023 | Reward modeling, KL-anchored RLHF, reward hacking, DPO | 15 |
+| [Era IV: Verifiable-Reward RL for Reasoning & Interactive Agents](#era-iv-2023present-verifiable-reward-rl-for-reasoning--interactive-agents) | 2023–Present | Verifiers, PRMs, GRPO/RLVR, test-time scaling, web and code agents | 31 |
+| [Real-World Applications Outside Games & Text](#real-world-applications-outside-games--text) | 2018–2026 | Robotics/VLA, traffic, finance, chip placement, clinical care, geometry | 14 |
+| [Frontier & Open Problems](#frontier--open-problems) | 2021–2026 | `pass@k` elicitation, entropy control, implicit curriculum, RLVR theory | 9 |
+| **Total** | **2015–2026** | **Primary literature synchronized with CSV & BibTeX** | **155** |
+
 ## Core Conceptual Summary
 
-Grouping systems by algorithmic family alone obscures why identical update rules succeed in one domain and stall in another. The table below places four overlapping regimes into a shared optimization frame, comparing where the **prior**, **evaluator**, and **transitions** come from and which assumption breaks at each boundary.
+Grouping systems by algorithmic family alone obscures why identical update rules succeed in one domain and stall in another. The table below places the four overlapping regimes into a shared optimization frame, comparing where the **prior**, **evaluator**, and **transitions** come from and which assumption breaks at each boundary.
 
 | Era | Prior Competence | Evaluator Fidelity | Transition Access | Signature Methods | Primary Failure Boundary |
 |---|---|---|---|---|---|
@@ -28,22 +43,7 @@ Grouping systems by algorithmic family alone obscures why identical update rules
 | **Era III (2020–2023)**<br>Preference Post-Training (RLHF & Direct Alignment) | Broad web-scale pretrained language policy + supervised reference policy | Learned preference reward models ($r_\phi$) from human or AI comparisons | Autoregressive token-prefix transitions (plus browser tool steps in WebGPT) | InstructGPT, Constitutional AI, RLAIF, DPO, Online/Iterative Alignment | Reward-model Goodhart overoptimization under sustained KL pressure; offline preference distribution shift |
 | **Era IV (2023–Present)**<br>Verifiable-Reward RL for Reasoning & Interactive Agents | Broad pretrained language/multimodal policy + recipe-dependent cold-start SFT | Programmatic verifiers, unit tests, process reward models (PRMs), or task checkers | Generated reasoning traces or live multi-turn web/code POMDP trajectories | RLTF, DeepSeekMath/GRPO, DeepSeek-R1, DAPO, EntroPIC, Search-R1, ProAct, OpenWebRL | Narrow verifier coverage; sparse credit and long-horizon entropy/rollout collapse; elicitation vs. new capability (`pass@k`) |
 
----
-
-## Quick Navigation
-
-| Section | Focus | Papers |
-|---|---|---:|
-| [Foundational Context & Surveys](#foundational-context--surveys) | Pre-2016 baselines (DQN, TRPO) and prior RL / RLHF surveys | 5 |
-| [Era I (2016–2018): Self-Play & Deep RL Foundations](#era-i-20162018-self-play--deep-rl-foundations) | MCTS self-play, policy gradients, distributional RL, intrinsic exploration | 19 |
-| [Era II (2018–2022): Large-Scale RL, World Models & Offline RL](#era-ii-20182022-large-scale-rl-world-models--offline-rl) | Off-policy control, distributed MARL, world models, offline RL | 62 |
-| [Era III (2020–2023): Preference Post-Training (RLHF & Direct Alignment)](#era-iii-20202023-preference-post-training-rlhf--direct-alignment) | Reward modeling, KL-anchored RLHF, reward hacking, DPO | 15 |
-| [Era IV (2023–Present): Verifiable-Reward RL for Reasoning & Interactive Agents](#era-iv-2023present-verifiable-reward-rl-for-reasoning--interactive-agents) | Verifiers, PRMs, GRPO/RLVR, test-time scaling, web and code agents | 31 |
-| [Real-World Applications Outside Games & Text](#real-world-applications-outside-games--text) | Robotics/VLA, traffic, finance, chip placement, clinical care, geometry | 14 |
-| [Frontier & Open Problems](#frontier--open-problems) | `pass@k` elicitation, entropy control, implicit curriculum, RLVR theory | 9 |
-| **Total** | **2015–2026 primary literature** | **155** |
-
-Utilities: [Open-Source RL Frameworks](#open-source-rl-frameworks) · [Data & BibTeX](#data--bibtex) · [Contributing](#contributing) · [Citation](#citation) · [License](#license)
+Resources: [Open-Source RL Frameworks](#open-source-rl-frameworks) · [Data & BibTeX](#data--bibtex) · [Contributing](#contributing) · [License](#license)
 
 ---
 
@@ -318,22 +318,6 @@ When adding a paper via pull request, update all three files (`README.md`, `pape
   booktitle    = {Proc. NeurIPS},
   year         = {2025},
   url          = {https://arxiv.org/abs/2501.00000}
-}
-```
-
----
-
-## Citation
-
-If this catalog is useful in your work, you may cite the repository as follows (metadata also provided in [`CITATION.cff`](CITATION.cff)):
-
-```bibtex
-@misc{ye2026awesomemodernrl,
-  author       = {Ye, Deheng},
-  title        = {Awesome Modern Reinforcement Learning},
-  year         = {2026},
-  howpublished = {\url{https://github.com/YeDeheng/Awesome-Modern-RL}},
-  note         = {Curated taxonomy, reading list, and BibTeX catalog}
 }
 ```
 
